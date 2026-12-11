@@ -1,0 +1,4035 @@
+{
+  "entries": [
+    {
+      "source": "Peggy's Post",
+      "target": "Почта Пегги"
+    },
+    {
+      "source": "Hello!",
+      "target": "Здравствуйте!"
+    },
+    {
+      "source": "Hi!",
+      "target": "Привет!"
+    },
+    {
+      "source": "Ciao!",
+      "target": "Приветствую!"
+    },
+    {
+      "source": "Aloha!",
+      "target": "Алоха!"
+    },
+    {
+      "source": "Ahoy!",
+      "target": "Здорово!"
+    },
+    {
+      "source": "Greetings!",
+      "target": "Добрый день!"
+    },
+    {
+      "source": "Goodbye!",
+      "target": "До свидания!"
+    },
+    {
+      "source": "How unfortunate!",
+      "target": "Вот досада!"
+    },
+    {
+      "source": "See you later!",
+      "target": "До встречи!"
+    },
+    {
+      "source": "Till next time!",
+      "target": "До скорой встречи!"
+    },
+    {
+      "source": "Thanks!",
+      "target": "Спасибо!"
+    },
+    {
+      "source": "Much appreciated!",
+      "target": "Большое спасибо!"
+    },
+    {
+      "source": "{0} Please send this package to {1}.",
+      "target": "{0} Отправьте, пожалуйста, посылку. Регион: {1}.",
+      "mode": "template"
+    },
+    {
+      "source": "{0} Could you please send this package to {1}.",
+      "target": "{0} Не могли бы вы отправить эту посылку? Получатель: {1}.",
+      "mode": "template"
+    },
+    {
+      "source": "{0} I'd like to send this parcel to {1} in {2}.",
+      "target": "{0} Хочу отправить посылку. Получатель: {1}, город: {2}.",
+      "mode": "template"
+    },
+    {
+      "source": "{0} Would it be possible to send this package to {1} some time soon?",
+      "target": "{0} Не могли бы вы отправить посылку в ближайшие дни? Город: {1}.",
+      "mode": "template"
+    },
+    {
+      "source": "Saving",
+      "target": "Сохранение"
+    },
+    {
+      "source": "A new Stamp Quest collection has been shipped...",
+      "target": "Вам выслали новую коллекцию клуба «Охота за марками»..."
+    },
+    {
+      "source": "Multiple new Stamp Quest collections have been shipped...",
+      "target": "Вам выслали несколько новых коллекций клуба «Охота за марками»..."
+    },
+    {
+      "source": "Stamp Quest shipment cancelled...",
+      "target": "Отправка коллекции клуба «Охота за марками» отменена..."
+    },
+    {
+      "source": "Unknown Collection",
+      "target": "Неизвестная коллекция"
+    },
+    {
+      "source": "N/A",
+      "target": "Н/Д"
+    },
+    {
+      "source": "NONE",
+      "target": "НЕТ"
+    },
+    {
+      "source": "ERROR!",
+      "target": "ОШИБКА!"
+    },
+    {
+      "source": "REMARKS",
+      "target": "ПРИМЕЧАНИЯ"
+    },
+    {
+      "source": "TODAY'S STATS:",
+      "target": "СТАТИСТИКА ЗА ДЕНЬ:"
+    },
+    {
+      "source": "Parcels Received:\n\n",
+      "target": "Принято посылок:\n\n"
+    },
+    {
+      "source": "Parcels Rejected:\n\n",
+      "target": "Возвращено посылок:\n\n"
+    },
+    {
+      "source": "Current Funds:\n\n",
+      "target": "Средства на счету:\n\n"
+    },
+    {
+      "source": "Marketing Level:\n\n",
+      "target": "Уровень рекламы:\n\n"
+    },
+    {
+      "source": "Package weight:",
+      "target": "Вес посылки:"
+    },
+    {
+      "source": "Expected postage:\n",
+      "target": "Требуемый тариф:\n"
+    },
+    {
+      "source": "Applied postage:",
+      "target": "Оплачено марками:"
+    },
+    {
+      "source": "Package state:",
+      "target": "Состояние посылки:"
+    },
+    {
+      "source": "Damaged",
+      "target": "Повреждена"
+    },
+    {
+      "source": "Required stamp:",
+      "target": "Требуемый оттиск:"
+    },
+    {
+      "source": "Missing",
+      "target": "Отсутствует"
+    },
+    {
+      "source": "Returned to sender:\n",
+      "target": "Возвращена отправителю:\n"
+    },
+    {
+      "source": "Destination {0} not on {1} route.",
+      "target": "Город {0} вне маршрута «{1}».",
+      "mode": "template"
+    },
+    {
+      "source": "Pay Outstanding Loan ({0})",
+      "target": "Погасить задолженность ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "The loan payment ({0}) is due tomorrow!",
+      "target": "Завтра срок платежа по займу ({0})!",
+      "mode": "template"
+    },
+    {
+      "source": "{0} day till loan payment ({1}) is due",
+      "target": "До платежа по займу ({1}) остался {0} день",
+      "mode": "template"
+    },
+    {
+      "source": "{0} days till loan payment ({1}) is due",
+      "target": "До платежа по займу ({1}) осталось {0} дн.",
+      "mode": "template"
+    },
+    {
+      "source": "BOOKKEEPING: <i> {0} </i>",
+      "target": "ИТОГИ ДНЯ: <i> {0} </i>",
+      "mode": "template"
+    },
+    {
+      "source": "Savings:\n",
+      "target": "Остаток на счету:\n"
+    },
+    {
+      "source": "Shipped packages:\n",
+      "target": "Отправлено посылок:\n"
+    },
+    {
+      "source": "   total area*:\n",
+      "target": "   общая площадь*:\n"
+    },
+    {
+      "source": "   overpaid convenience fee:\n",
+      "target": "   сбор за переплату:\n"
+    },
+    {
+      "source": "   amount overpaid:\n",
+      "target": "   сумма переплаты:\n"
+    },
+    {
+      "source": "   underpaid processing fee*:\n",
+      "target": "   сбор за недоплату*:\n"
+    },
+    {
+      "source": "   amount underpaid:\n",
+      "target": "   сумма недоплаты:\n"
+    },
+    {
+      "source": "   wrong destination charge*:\n",
+      "target": "   штраф за неверный маршрут*:\n"
+    },
+    {
+      "source": "   damaged goods charge*:\n",
+      "target": "   штраф за повреждения*:\n"
+    },
+    {
+      "source": "   missing stamp:\n",
+      "target": "   нет оттиска:\n"
+    },
+    {
+      "source": "Shipped packages**:\n",
+      "target": "Отправлено посылок**:\n"
+    },
+    {
+      "source": "This way up BONUS:\n",
+      "target": "БОНУС за верную укладку:\n"
+    },
+    {
+      "source": "Overweight BONUS:\n",
+      "target": "БОНУС за тяжёлый груз:\n"
+    },
+    {
+      "source": "Region stamp BONUS:\n",
+      "target": "БОНУС за оттиск:\n"
+    },
+    {
+      "source": "Complete ship BONUS:\n",
+      "target": "БОНУС за полную загрузку:\n"
+    },
+    {
+      "source": "BONUS",
+      "target": "БОНУС"
+    },
+    {
+      "source": "Loan payment:\n",
+      "target": "Платёж по займу:\n"
+    },
+    {
+      "source": "Unshipped packages:\n",
+      "target": "Неотправленные посылки:\n"
+    },
+    {
+      "source": "TOTAL SAVINGS:\n",
+      "target": "ИТОГО НА СЧЕТУ:\n"
+    },
+    {
+      "source": "TOTAL SAVINGS: {0}\n",
+      "target": "ИТОГО НА СЧЕТУ: {0}\n",
+      "mode": "template"
+    },
+    {
+      "source": "Bookkeeping refuses to elaborate\n     any further -- this is a mess!",
+      "target": "Бухгалтерия отказывается пояснять\n     что-либо ещё. Тут полный бардак!"
+    },
+    {
+      "source": "Bookkeeping refuses to elaborate\n     any further -- they don't pay me enough to break this down!",
+      "target": "Бухгалтерия отказывается вдаваться\n     в подробности: нам за это мало платят!"
+    },
+    {
+      "source": "Bookkeeping refuses to elaborate\n     any further -- do they even train postmasters any more?",
+      "target": "Бухгалтерия отказывается пояснять\n     дальше. Начальников почты нынче не учат?"
+    },
+    {
+      "source": "Too many mistakes made! ",
+      "target": "Слишком много ошибок! "
+    },
+    {
+      "source": "Any remaining unshipped packages will be fined {0} per package at the end of the day tomorrow! ",
+      "target": "Завтра в конце дня за каждую неотправленную посылку начислят штраф в размере {0}! ",
+      "mode": "template"
+    },
+    {
+      "source": "(you have {0})\n",
+      "target": "(осталось: {0})\n",
+      "mode": "template"
+    },
+    {
+      "source": "VOL. {0}, NO.{1}",
+      "target": "ТОМ {0}, № {1}",
+      "mode": "template"
+    },
+    {
+      "source": "PRICE: {0}",
+      "target": "ЦЕНА: {0}",
+      "mode": "template"
+    },
+    {
+      "source": "Issued: {0}",
+      "target": "Выдано: {0}",
+      "mode": "template"
+    },
+    {
+      "source": "New Simcoe",
+      "target": "Нью-Симко"
+    },
+    {
+      "source": "Tator Isles",
+      "target": "Острова Тейтор"
+    },
+    {
+      "source": "Verbois",
+      "target": "Вербуа"
+    },
+    {
+      "source": "Gardonia",
+      "target": "Гардония"
+    },
+    {
+      "source": "Urowice",
+      "target": "Уровице"
+    },
+    {
+      "source": "NEW SIMCOE",
+      "target": "НЬЮ-СИМКО"
+    },
+    {
+      "source": "TATOR ISLES",
+      "target": "ОСТРОВА ТЕЙТОР"
+    },
+    {
+      "source": "Green",
+      "target": "Зелёный"
+    },
+    {
+      "source": "Red",
+      "target": "Красный"
+    },
+    {
+      "source": "Yellow",
+      "target": "Жёлтый"
+    },
+    {
+      "source": "Purple",
+      "target": "Фиолетовый"
+    },
+    {
+      "source": "Blue",
+      "target": "Синий"
+    },
+    {
+      "source": "Cargo Left",
+      "target": "Левый грузовой рейс"
+    },
+    {
+      "source": "Cargo Right",
+      "target": "Правый грузовой рейс"
+    },
+    {
+      "source": "Starter\nPack\n{0}",
+      "target": "Стартовый\nнабор\n{0}",
+      "mode": "template"
+    },
+    {
+      "source": "Stamp\nPack\n{0}",
+      "target": "Набор\nмарок\n{0}",
+      "mode": "template"
+    },
+    {
+      "source": "Endless",
+      "target": "Без конца"
+    },
+    {
+      "source": "Story",
+      "target": "Сюжетный режим"
+    },
+    {
+      "source": "ERROR: {0}",
+      "target": "ОШИБКА: {0}",
+      "mode": "template"
+    },
+    {
+      "source": "{0} parcels shipped since assuming the post office, {1} in loans, {2} in funds.",
+      "target": "С начала работы на почте отправлено посылок: {0}; долг: {1}; остаток средств: {2}.",
+      "mode": "template"
+    },
+    {
+      "source": "Lighthouse remains untraversed past the main floor, substantial repairs required.",
+      "target": "Верхние этажи маяка ещё не обследованы. Требуется серьёзный ремонт."
+    },
+    {
+      "source": "Download save file",
+      "target": "Скачать файл сохранения"
+    },
+    {
+      "source": "Select Save File",
+      "target": "Выбрать файл сохранения"
+    },
+    {
+      "source": "Open File",
+      "target": "Открыть файл"
+    },
+    {
+      "source": "Save File",
+      "target": "Сохранить файл"
+    },
+    {
+      "source": "Select Folder",
+      "target": "Выбрать папку"
+    },
+    {
+      "source": "Error: ",
+      "target": "Ошибка: "
+    },
+    {
+      "source": "Expected postage:",
+      "target": "Требуемый тариф:"
+    },
+    {
+      "source": "Returned to sender:",
+      "target": "Возвращена отправителю:"
+    },
+    {
+      "source": "Savings:",
+      "target": "Остаток на счету:"
+    },
+    {
+      "source": "Shipped packages:",
+      "target": "Отправлено посылок:"
+    },
+    {
+      "source": "total area*:",
+      "target": "общая площадь*:"
+    },
+    {
+      "source": "overpaid convenience fee:",
+      "target": "сбор за переплату:"
+    },
+    {
+      "source": "amount overpaid:",
+      "target": "сумма переплаты:"
+    },
+    {
+      "source": "underpaid processing fee*:",
+      "target": "сбор за недоплату*:"
+    },
+    {
+      "source": "amount underpaid:",
+      "target": "сумма недоплаты:"
+    },
+    {
+      "source": "wrong destination charge*:",
+      "target": "штраф за неверный маршрут*:"
+    },
+    {
+      "source": "damaged goods charge*:",
+      "target": "штраф за повреждения*:"
+    },
+    {
+      "source": "missing stamp:",
+      "target": "нет оттиска:"
+    },
+    {
+      "source": "Shipped packages**:",
+      "target": "Отправлено посылок**:"
+    },
+    {
+      "source": "This way up BONUS:",
+      "target": "БОНУС за верную укладку:"
+    },
+    {
+      "source": "Overweight BONUS:",
+      "target": "БОНУС за тяжёлый груз:"
+    },
+    {
+      "source": "Region stamp BONUS:",
+      "target": "БОНУС за оттиск:"
+    },
+    {
+      "source": "Complete ship BONUS:",
+      "target": "БОНУС за полную загрузку:"
+    },
+    {
+      "source": "Loan payment:",
+      "target": "Платёж по займу:"
+    },
+    {
+      "source": "Unshipped packages:",
+      "target": "Неотправленные посылки:"
+    },
+    {
+      "source": "TOTAL SAVINGS:",
+      "target": "ИТОГО НА СЧЕТУ:"
+    },
+    {
+      "source": "TOTAL SAVINGS: {0}",
+      "target": "ИТОГО НА СЧЕТУ: {0}"
+    },
+    {
+      "source": "(you have {0})",
+      "target": "(осталось: {0})"
+    },
+    {
+      "source": "<b>REMARKS</b>",
+      "target": "<b>ПРИМЕЧАНИЯ</b>"
+    },
+    {
+      "source": "<b><u>TODAY'S STATS:</u></b>",
+      "target": "<b><u>СТАТИСТИКА ЗА ДЕНЬ:</u></b>"
+    },
+    {
+      "source": "<b>NONE</b>",
+      "target": "<b>НЕТ</b>"
+    },
+    {
+      "source": "<b>Damaged</b>",
+      "target": "<b>Повреждена</b>"
+    },
+    {
+      "source": "<b>Missing</b>",
+      "target": "<b>Отсутствует</b>"
+    },
+    {
+      "source": "Shipped packages<color=orange>**</color>:",
+      "target": "Отправлено посылок<color=orange>**</color>:"
+    },
+    {
+      "source": "This way up <color=orange>BONUS</color>:",
+      "target": "Верная укладка <color=orange>БОНУС</color>:"
+    },
+    {
+      "source": "Overweight <color=orange>BONUS</color>:",
+      "target": "Тяжёлый груз <color=orange>БОНУС</color>:"
+    },
+    {
+      "source": "Region stamp <color=orange>BONUS</color>:",
+      "target": "Оттиск <color=orange>БОНУС</color>:"
+    },
+    {
+      "source": "Complete ship <color=orange>BONUS</color>:",
+      "target": "Полная загрузка <color=orange>БОНУС</color>:"
+    },
+    {
+      "source": "BLUE",
+      "target": "СИНИЙ"
+    },
+    {
+      "source": "GREEN",
+      "target": "ЗЕЛЁНЫЙ"
+    },
+    {
+      "source": "YELLOW",
+      "target": "ЖЁЛТЫЙ"
+    },
+    {
+      "source": "RED",
+      "target": "КРАСНЫЙ"
+    },
+    {
+      "source": "PURPLE",
+      "target": "ФИОЛЕТОВЫЙ"
+    },
+    {
+      "source": "VERBOIS",
+      "target": "ВЕРБУА"
+    },
+    {
+      "source": "GARDONIA",
+      "target": "ГАРДОНИЯ"
+    },
+    {
+      "source": "UROWICE",
+      "target": "УРОВИЦЕ"
+    },
+    {
+      "source": "Dinghy",
+      "target": "Шлюпка"
+    },
+    {
+      "source": "Galleon",
+      "target": "Галеон"
+    },
+    {
+      "source": "Paddlewheel",
+      "target": "Колёсный пароход"
+    },
+    {
+      "source": "Schooner",
+      "target": "Шхуна"
+    },
+    {
+      "source": "Shed",
+      "target": "Склад"
+    },
+    {
+      "source": "Steam",
+      "target": "Пароход"
+    },
+    {
+      "source": "Train",
+      "target": "Поезд"
+    },
+    {
+      "source": "Issued:",
+      "target": "Выдано:"
+    },
+    {
+      "source": "PRICE:",
+      "target": "ЦЕНА:"
+    },
+    {
+      "source": "Parcels Received:",
+      "target": "Принято посылок:"
+    },
+    {
+      "source": "Parcels Rejected:",
+      "target": "Возвращено посылок:"
+    },
+    {
+      "source": "Current Funds:",
+      "target": "Средства на счету:"
+    },
+    {
+      "source": "Marketing Level:",
+      "target": "Уровень рекламы:"
+    },
+    {
+      "source": "Wrong destination",
+      "target": "Неверный маршрут"
+    },
+    {
+      "source": "Starter Pack",
+      "target": "Стартовый набор"
+    },
+    {
+      "source": "Stamp Pack",
+      "target": "Набор марок"
+    },
+    {
+      "source": "This way up",
+      "target": "Верх"
+    },
+    {
+      "source": "Overweight",
+      "target": "Тяжёлый груз"
+    },
+    {
+      "source": "Region stamp",
+      "target": "Печать отделения"
+    },
+    {
+      "source": "Package",
+      "target": "Посылка"
+    },
+    {
+      "source": "Parcels",
+      "target": "Посылки"
+    },
+    {
+      "source": "<b>REMARKS</b>: {0} parcels shipped since assuming the post office, {1} in loans, {2} in funds. Lighthouse remains untraversed past the main floor, substantial repairs required.",
+      "target": "<b>ПРИМЕЧАНИЯ</b>: С начала работы на почте отправлено посылок: {0}; долг: {1}; остаток средств: {2}. Верхние этажи маяка ещё не обследованы. Требуется серьёзный ремонт.",
+      "mode": "template"
+    },
+    {
+      "source": "Destination <color={0}><u><size=120%>{1}</size></u></color> not on <color={2}><u><size=120%>{3}</size></u></color> route.",
+      "target": "Город <color={0}><u><size=120%>{1}</size></u></color> вне маршрута «<color={2}><u><size=120%>{3}</size></u></color>».",
+      "mode": "template"
+    },
+    {
+      "source": "  <color=orange>**</color>Too many mistakes made! {0}",
+      "target": "  <color=orange>**</color>Слишком много ошибок! {0}",
+      "mode": "template"
+    },
+    {
+      "source": "Any remaining unshipped packages will be fined {0} per package <color={1}>at the end of the day tomorrow! </color>",
+      "target": "За каждую оставшуюся посылку начислят штраф {0} <color={1}>завтра в конце дня! </color>",
+      "mode": "template"
+    },
+    {
+      "source": "(<color={0}>you have {1}</color>)",
+      "target": "(осталось посылок: <color={0}>{1}</color>)",
+      "mode": "template"
+    },
+    {
+      "source": "The Wayward Mariner",
+      "target": "Непутёвый моряк"
+    },
+    {
+      "source": "Tomorrow's newspaper forecasting shipping routes",
+      "target": "Завтрашняя газета с прогнозом рейсов"
+    },
+    {
+      "source": "Marketing",
+      "target": "Реклама"
+    },
+    {
+      "source": "Increase number of customers tomorrow",
+      "target": "Завтра придёт больше клиентов"
+    },
+    {
+      "source": "Mystery Pack",
+      "target": "Набор-сюрприз"
+    },
+    {
+      "source": "Get a KAN-Post booster pack of stamps (permanent until used)",
+      "target": "Набор марок KAN-Post (хранится до вскрытия)"
+    },
+    {
+      "source": "Starter Pack Lvl2",
+      "target": "Стартовый набор II"
+    },
+    {
+      "source": " Upgrade the starter stamp pack (permanent)",
+      "target": "Улучшает стартовый набор марок (навсегда)"
+    },
+    {
+      "source": "Upgrade the starter stamp pack (permanent)",
+      "target": "Улучшает стартовый набор марок (навсегда)"
+    },
+    {
+      "source": "Charter Route",
+      "target": "Дополнительный рейс"
+    },
+    {
+      "source": "Charter an extra route for tomorrow",
+      "target": "Заказать дополнительный рейс на завтра"
+    },
+    {
+      "source": "Deluxe Charter",
+      "target": "Двойной рейс"
+    },
+    {
+      "source": "Charter 2 extra routes for tomorrow",
+      "target": "Заказать два дополнительных рейса на завтра"
+    },
+    {
+      "source": "Desk Addition",
+      "target": "Расширение стола"
+    },
+    {
+      "source": "Unlocks more upgrades. Comes with a free calendar (permanent)",
+      "target": "Открывает новые улучшения. Календарь в подарок (навсегда)"
+    },
+    {
+      "source": "Auto Stamp Sorter",
+      "target": "Автосортировщик марок"
+    },
+    {
+      "source": "Improve your stamp organization with the Hoppla20<sup>TM</sup> (permanent)",
+      "target": "Помогает упорядочить марки с помощью Hoppla20<sup>TM</sup> (навсегда)"
+    },
+    {
+      "source": "Auto Stamp Sorter II",
+      "target": "Автосортировщик марок II"
+    },
+    {
+      "source": "Adds a sorting algorithm module to the original Hoppla20<sup>TM</sup> (permanent)",
+      "target": "Добавляет модуль сортировки к Hoppla20<sup>TM</sup> (навсегда)"
+    },
+    {
+      "source": "Hire a Locksmith",
+      "target": "Услуги слесаря"
+    },
+    {
+      "source": "Unlocks the shed for storing packages (permanent)",
+      "target": "Открывает склад для посылок (навсегда)"
+    },
+    {
+      "source": "Collector's Pack",
+      "target": "Коллекционный набор"
+    },
+    {
+      "source": "Limited edition pack of stamps. Collect them all!",
+      "target": "Лимитированная серия марок. Соберите всю коллекцию!"
+    },
+    {
+      "source": "Glue \"B\" Gone",
+      "target": "Удалитель марок"
+    },
+    {
+      "source": "Remove those pesky stuck-on stamps with ease! (permanent)",
+      "target": "Позволяет без труда снимать наклеенные марки (навсегда)"
+    },
+    {
+      "source": "Starter Pack Lvl3",
+      "target": "Стартовый набор III"
+    },
+    {
+      "source": "Offering to the Sea",
+      "target": "Дар морю"
+    },
+    {
+      "source": "Increases the chance of larger ships tomorrow",
+      "target": "Завтра с большей вероятностью прибудут крупные суда"
+    },
+    {
+      "source": "Nautical Flags",
+      "target": "Морские флаги"
+    },
+    {
+      "source": "A laminated poster. Could I store stamps on the back? (permanent)",
+      "target": "Ламинированный плакат. Может, хранить марки на обороте? (навсегда)"
+    },
+    {
+      "source": "Halloween Pack",
+      "target": "Хеллоуинский набор"
+    },
+    {
+      "source": "Stamp Quest Pages",
+      "target": "Страницы альбома"
+    },
+    {
+      "source": "Additional storage pages for your stamp collection (permanent)",
+      "target": "Дополнительные страницы для коллекции марок (навсегда)"
+    },
+    {
+      "source": "Winterfest Pack",
+      "target": "Зимний набор"
+    },
+    {
+      "source": "SQC: Winterfest",
+      "target": "Альбом «Зимний праздник»"
+    },
+    {
+      "source": "The winterfest booklet for your Stamp Quest collection (permanent)",
+      "target": "Зимний выпуск альбома «Охота за марками» (навсегда)"
+    },
+    {
+      "source": "Port Zee",
+      "target": "Порт-Зи"
+    },
+    {
+      "source": "Ruffalo",
+      "target": "Раффало"
+    },
+    {
+      "source": "Jaszke",
+      "target": "Яшке"
+    },
+    {
+      "source": "Nisk",
+      "target": "Ниск"
+    },
+    {
+      "source": "Lucinda",
+      "target": "Люсинда"
+    },
+    {
+      "source": "Aedan",
+      "target": "Эйдан"
+    },
+    {
+      "source": "Port Sian",
+      "target": "Порт-Сиан"
+    },
+    {
+      "source": "Fiontar",
+      "target": "Фионтар"
+    },
+    {
+      "source": "Ste. Leon",
+      "target": "Сент-Леон"
+    },
+    {
+      "source": "Fortier",
+      "target": "Фортье"
+    },
+    {
+      "source": "Tronno",
+      "target": "Тронно"
+    },
+    {
+      "source": "W. Zed",
+      "target": "Западный Зед"
+    },
+    {
+      "source": "E. Zed",
+      "target": "Восточный Зед"
+    },
+    {
+      "source": "Port Debit",
+      "target": "Порт-Дебит"
+    },
+    {
+      "source": "Peggy's Port",
+      "target": "Порт Пегги"
+    },
+    {
+      "source": "Mr. Ronan Canny\n16 Flannagan Dr\nLucinda\nTator Isles",
+      "target": "Г-н Ронан Кэнни\nпр-д Фланнаган, 16\nЛюсинда\nОстрова Тейтор"
+    },
+    {
+      "source": "stamp storage option A",
+      "target": "Вариант хранения марок А"
+    },
+    {
+      "source": "GARDONIA & VERBOIS",
+      "target": "ГАРДОНИЯ И ВЕРБУА"
+    },
+    {
+      "source": "Price",
+      "target": "Цена"
+    },
+    {
+      "source": "WEIGHT RANGE (g)",
+      "target": "ВЕС (г)"
+    },
+    {
+      "source": "by Destination($)",
+      "target": "по региону ($)"
+    },
+    {
+      "source": "**************\n11/05/72 NOTE: scale can now weigh AND sum postage $$$\n**************",
+      "target": "**************\n11/05/72 ПРИМЕЧАНИЕ: весы теперь не только взвешивают посылки, но и подсчитывают стоимость марок $$$\n**************"
+    },
+    {
+      "source": "SHIPPING RULES",
+      "target": "ПРАВИЛА ПЕРЕСЫЛКИ"
+    },
+    {
+      "source": "POSTMASTER'S\nRULE BOOK",
+      "target": "ПРАВИЛА\nРАБОТЫ ПОЧТЫ"
+    },
+    {
+      "source": "*disregarding will incur fines",
+      "target": "*за нарушение предусмотрены штрафы"
+    },
+    {
+      "source": "[DATE]",
+      "target": "[ДАТА]"
+    },
+    {
+      "source": "The Postmaster\nPeggy's Point Lighthouse\nNew Simcoe",
+      "target": "Начальнику почты\nМаяк на мысе Пегги\nНью-Симко"
+    },
+    {
+      "source": "Parcels can be rejected  or stored on desk if destination unavailable\n-----------------------\nKan-Post will restock any used stamps daily from the issued starter stamp pack\n-----------------------\nKan-Post will fine:\n- outstanding unsent packages on Day 7\n- inaccurate postage\n- invalid destinations\n- lack of postage\n",
+      "target": "Если нужного рейса нет, посылку можно вернуть отправителю или оставить на столе\n-----------------------\nKAN-Post ежедневно восполняет запас марок стартового набора\n-----------------------\nKAN-Post штрафует за:\n- неотправленные к концу 7-го дня посылки\n- неверную оплату пересылки\n- отправку не по тому маршруту\n- отсутствие марок\n"
+    },
+    {
+      "source": "This page was rudely torn out and stolen by Cpt. J. Kyd on 03-04-70 in an outrage at the increase in postage costs. \n\nIt was kindly retrieved by D. Bacon, however, the damage still remains.\n",
+      "target": "03-04-70 капитан Дж. Кид в ярости вырвал и унёс эту страницу в знак протеста против повышения почтовых тарифов.\n\nД. Бейкон любезно вернул её, но повреждения остались.\n"
+    },
+    {
+      "source": "\nKan-Post will restock any used stamps daily from the issued starter stamp pack\n-----------------------\nKan-Post will fine:\n- inaccurate postage\n- lack of postage\n",
+      "target": "\nKAN-Post ежедневно восполняет запас марок стартового набора\n-----------------------\nKAN-Post штрафует за:\n- неверную оплату пересылки\n- отсутствие марок\n"
+    },
+    {
+      "source": "* see",
+      "target": "* см."
+    },
+    {
+      "source": "next page for details",
+      "target": "подробности на следующей странице"
+    },
+    {
+      "source": "<b><u>TODAY'S STATS:</b></u>\n\nParcels Received:\n\nParcels Rejected:\n\nCurrent Funds:\n\nMarketing Level:\n",
+      "target": "<b><u>СТАТИСТИКА ЗА ДЕНЬ:</b></u>\n\nПринято посылок:\n\nВозвращено посылок:\n\nСредства на счету:\n\nУровень рекламы:\n"
+    },
+    {
+      "source": "stamp storage option B",
+      "target": "Вариант хранения марок Б"
+    },
+    {
+      "source": "ISSUED: [DATE]",
+      "target": "ВЫДАНО: [ДАТА]"
+    },
+    {
+      "source": "[REGION]",
+      "target": "[РЕГИОН]"
+    },
+    {
+      "source": "Until further notice, parcels sent to ________________ require the stamp of the processing post-office.",
+      "target": "До особого распоряжения на посылки в ________________ необходимо ставить печать своего почтового отделения."
+    },
+    {
+      "source": "INSECTS",
+      "target": "НАСЕКОМЫЕ"
+    },
+    {
+      "source": "INSECTS & PATTERNS",
+      "target": "НАСЕКОМЫЕ И УЗОРЫ"
+    },
+    {
+      "source": "Smartech enterprises is not responsible for any accident or injury caused by improper use of the hoppla20<sup>tm</sup>sorter.",
+      "target": "Компания Smartech не несёт ответственности за несчастные случаи и травмы, вызванные неправильной эксплуатацией сортировщика Hoppla20<sup>tm</sup>."
+    },
+    {
+      "source": "delta\techo\tfoxtrot\tgolf",
+      "target": "дельта\tэхо\tфокстрот\tгольф"
+    },
+    {
+      "source": "papa\tquebec\tromeo\tsierra",
+      "target": "папа\tквебек\tромео\tсьерра"
+    },
+    {
+      "source": "AUTO\n POSTAGE SORTER",
+      "target": "АВТОМАТИЧЕСКИЙ\n СОРТИРОВЩИК МАРОК"
+    },
+    {
+      "source": "toggle shipping /mistake preview",
+      "target": "экран отправки / разбор ошибок"
+    },
+    {
+      "source": "hotel\tindia\tjuliet\tkilo",
+      "target": "хотэл\tиндия\tджульетт\tкило"
+    },
+    {
+      "source": "<b>VC OPTIMAL</b> KAN-Post issued stamps sorted to the front",
+      "target": "<b>ОПТИМАЛЬНО</b> Марки KAN-Post первыми выходят из сортировщика"
+    },
+    {
+      "source": "<b>1.steam:</b> activate steam function to loosen postage adhesive",
+      "target": "<b>1. Пар:</b> включите подачу пара, чтобы размягчить клей на марке"
+    },
+    {
+      "source": "RE: loan re-payment\n\nAs a reminder, the terms and conditions of your loan require weekly payments of $10.00. late payments are subject to additional interest fees, and multiple missed payments will result in foreclosure.\n\nWe thank you for your business. \n\nSincerely,\n\n   EZ Loans ltd.",
+      "target": "ТЕМА: погашение займа\n\nНапоминаем, что по условиям договора необходимо еженедельно вносить $10.00. За просрочку начисляются дополнительные проценты. Неоднократная просрочка повлечёт изъятие заложенного имущества.\n\nБлагодарим за сотрудничество.\n\nС уважением,\n\n   EZ Loans Ltd."
+    },
+    {
+      "source": "    KAN-Post Notice:\n\nParcels being sent to specific regions must now be stamped with the processing post-office sigil. \n\n",
+      "target": "    Уведомление KAN-Post:\n\nНа посылки в определённые регионы теперь нужно ставить печать своего почтового отделения.\n\n"
+    },
+    {
+      "source": "L-Click",
+      "target": "ЛКМ"
+    },
+    {
+      "source": "Windowed mode",
+      "target": "Оконный режим"
+    },
+    {
+      "source": "Label Zoom",
+      "target": "Масштаб наклейки"
+    },
+    {
+      "source": "continued on next page",
+      "target": "продолжение на следующей странице"
+    },
+    {
+      "source": "end day",
+      "target": "завершить день"
+    },
+    {
+      "source": "click to activate stamp attraction mechanism",
+      "target": "нажмите, чтобы включить притяжение марок"
+    },
+    {
+      "source": "booster pack one-click-open",
+      "target": "открывать наборы марок одним нажатием"
+    },
+    {
+      "source": "The algorithm module requires the base hoppla20<sup>TM</sup> autosorter, which must be purchased seperately.",
+      "target": "Для модуля требуется базовый сортировщик Hoppla20<sup>TM</sup>, приобретаемый отдельно."
+    },
+    {
+      "source": "stamp sorting\nimproved!",
+      "target": "сортирует марки\nещё лучше!"
+    },
+    {
+      "source": "\tALFA\tBravo\tCharlie",
+      "target": "\tальфа\tбраво\tчарли"
+    },
+    {
+      "source": "USER MANUAL",
+      "target": "РУКОВОДСТВО ПОЛЬЗОВАТЕЛЯ"
+    },
+    {
+      "source": "sorts most stamps!",
+      "target": "сортирует почти любые марки!"
+    },
+    {
+      "source": "Glue 'B' Gone<sup>TM</sup> POSTAGE REMOVER MANUAL",
+      "target": "РУКОВОДСТВО ПО УДАЛИТЕЛЮ МАРОК Glue 'B' Gone<sup>TM</sup>"
+    },
+    {
+      "source": "HOPPLA20<sup>TM</sup> ALGORITHM MODULE",
+      "target": "МОДУЛЬ СОРТИРОВКИ HOPPLA20<sup>TM</sup>"
+    },
+    {
+      "source": "stamps will be sorted upon exit into stacks of unique denomination",
+      "target": "на выходе марки раскладываются по номиналам"
+    },
+    {
+      "source": "<b>SHY FILTER</b> Non-KAN-Post issued stamps sorted aside",
+      "target": "<b>ФИЛЬТР</b> Марки других почтовых служб отделяются от марок KAN-Post"
+    },
+    {
+      "source": "<b>2.scrape:</b> within 5 seconds of steaming, activate scraper to lift postage",
+      "target": "<b>2. Снятие:</b> в течение 5 секунд после обработки паром включите скребок, чтобы снять марку"
+    },
+    {
+      "source": "<b>RANDOM SORT</b> satisfies OG Hoppla20 sorter nostalgia",
+      "target": "<b>СЛУЧАЙНО</b> Для тех, кто скучает по старому Hoppla20"
+    },
+    {
+      "source": "stamp input funnel",
+      "target": "воронка для марок"
+    },
+    {
+      "source": "<b>Align postage</b> to be removed with crosshairs",
+      "target": "<b>Совместите марку</b> с перекрестием"
+    },
+    {
+      "source": "lima\tmike\tnovember\toscar",
+      "target": "лима\tмайк\tновембер\tоскар"
+    },
+    {
+      "source": "tango\tuniform\tvictor\twhiskey",
+      "target": "танго\tюниформ\tвиктор\tвиски"
+    },
+    {
+      "source": "toggle storage",
+      "target": "открыть / закрыть склад"
+    },
+    {
+      "source": "RE: missed loan payment\n\nYour account is overdue for payment. According to the agreed terms and conditions, late payments are subject to additional interest fees, added to your next bill. \n\nSubsequent missed payments will result in the immediate foreclosure of your property. \n\nSincerely,\n\n   EZ Loans ltd.",
+      "target": "ТЕМА: просроченный платёж\n\nВы просрочили платёж по займу. Согласно договору, за просрочку начисляются дополнительные проценты, которые будут включены в следующий счёт.\n\nПовторная просрочка повлечёт немедленное изъятие заложенного имущества.\n\nС уважением,\n\n   EZ Loans Ltd."
+    },
+    {
+      "source": "\txray\tyankee\tzulu",
+      "target": "\tикс-рей\tянки\tзулу"
+    },
+    {
+      "source": "next customer",
+      "target": "следующий клиент"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\nDue to complaints about damaged goods, Parcels may now affix a \"This way up label\".\n\nEnsure such parcels are shipped with the arrows pointing up  as such:\n\n",
+      "target": "    Уведомление KAN-Post:\n\nВ связи с жалобами на повреждение грузов отправители теперь могут помечать посылки наклейкой «Верх».\n\nПри отправке таких посылок убедитесь, что стрелки направлены вверх:\n\n"
+    },
+    {
+      "source": "Push held item   to back layer",
+      "target": "Убрать предмет на задний план"
+    },
+    {
+      "source": "preserve held item's layer",
+      "target": "Оставить предмет на прежнем слое"
+    },
+    {
+      "source": "Join our Discord!",
+      "target": "Наш Discord"
+    },
+    {
+      "source": "SPACE/CLICK HERE TO CONTINUE",
+      "target": "ПРОБЕЛ / ЩЕЛЧОК: ДАЛЕЕ"
+    },
+    {
+      "source": "POSTAGE $$$",
+      "target": "СТОИМОСТЬ МАРОК $$$"
+    },
+    {
+      "source": "*All parcels over 1000g are subject to a $1.50 surcharge in addition to the \" 600 - 999g\" cost\n*EXCEPTION: parcels sent to Verbois are subject to a $2.00 surcharge instead\n",
+      "target": "*За посылки тяжелее 1000 г взимается доплата $1.50 сверх тарифа «600 - 999 г»\n*ИСКЛЮЧЕНИЕ: для Вербуа доплата составляет $2.00\n"
+    },
+    {
+      "source": "drag and drop",
+      "target": "перетащить"
+    },
+    {
+      "source": "MISC",
+      "target": "РАЗНОЕ"
+    },
+    {
+      "source": "Hold item",
+      "target": "Взять предмет"
+    },
+    {
+      "source": "Your stamp:",
+      "target": "Ваша марка:"
+    },
+    {
+      "source": "- Keep your books, tools, etc. at your fingertips. \n- drag and drop to both store and retrieve compatible items.",
+      "target": "- Держите книги, инструменты и другие вещи под рукой.\n- Чтобы убрать предмет на полку или достать его, просто перетащите его."
+    },
+    {
+      "source": "submitted by Cyclone",
+      "target": "прислал Cyclone"
+    },
+    {
+      "source": "ship overweight parcels",
+      "target": "отправляйте тяжёлые посылки"
+    },
+    {
+      "source": "#0251 DESK HALF-SHELF ADDITION with install",
+      "target": "#0251 ДОПОЛНИТЕЛЬНАЯ ПОЛКА НА СТОЛ (с установкой)"
+    },
+    {
+      "source": "while holding stamper, Right-Click or press [r] to stamp parcel.\n\nInk will not adhere to other surfaces.",
+      "target": "Возьмите штемпель и нажмите ПКМ или [r], чтобы поставить оттиск на посылку.\n\nНа других поверхностях чернила не оставляют следов."
+    },
+    {
+      "source": "unable to",
+      "target": "невозможно"
+    },
+    {
+      "source": "!!! RESET DAY",
+      "target": "!!! НАЧАТЬ ДЕНЬ ЗАНОВО"
+    },
+    {
+      "source": "*All parcels over 1000g are subject to a $2.00 surcharge in addition to the \" 750 - 999g\" cost\n*EXCEPTION: parcels sent to Verbois are subject to a $3.50 surcharge instead\n",
+      "target": "*За посылки тяжелее 1000 г взимается доплата $2.00 сверх тарифа «750 - 999 г»\n*ИСКЛЮЧЕНИЕ: для Вербуа доплата составляет $3.50\n"
+    },
+    {
+      "source": "submitted by Kay",
+      "target": "прислал Kay"
+    },
+    {
+      "source": "rotate/use held item",
+      "target": "повернуть / использовать предмет"
+    },
+    {
+      "source": "n/a",
+      "target": "н/д"
+    },
+    {
+      "source": "Quit to menu",
+      "target": "Выйти в меню"
+    },
+    {
+      "source": "WINTERFEST",
+      "target": "ЗИМНИЙ ПРАЗДНИК"
+    },
+    {
+      "source": "pages flip\nback/forward",
+      "target": "листать страницы\nназад / вперёд"
+    },
+    {
+      "source": "FLOWERS",
+      "target": "ЦВЕТЫ"
+    },
+    {
+      "source": " issued: 04/08/72",
+      "target": " выдано: 04/08/72"
+    },
+    {
+      "source": "Wishlist on Steam!",
+      "target": "Добавить в список желаемого Steam!"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by weight and destination \n----------------------\nEnsure the parcel is loaded onto the correct shipping route for intended destination\n--- NOTE: toggle [TAB] -   to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от веса и региона назначения\n----------------------\nПогрузите посылку в транспорт нужного маршрута\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "(restart game if there's scaling issues with this)",
+      "target": "(при проблемах с масштабом перезапустите игру)"
+    },
+    {
+      "source": "Map of Shipping Routes",
+      "target": "Карта почтовых маршрутов"
+    },
+    {
+      "source": "submitted by LocalTaxEvader",
+      "target": "прислал LocalTaxEvader"
+    },
+    {
+      "source": "Summer '72",
+      "target": "Лето 72-го"
+    },
+    {
+      "source": "Flip page here ->",
+      "target": "Листать страницу ->"
+    },
+    {
+      "source": "Malian Ocean & Coastline\n\n",
+      "target": "Малианский океан и побережье\n\n"
+    },
+    {
+      "source": "Price chart updated",
+      "target": "Таблица тарифов обновлена"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by Parcel's destination (flip page for price chart)\n----------------------\nPostmaster must load processed parcel onto shipping vehicle\n--- NOTE: toggle [TAB] -   to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от региона назначения (см. таблицу на следующей странице)\n----------------------\nПогрузите подготовленную посылку в транспорт\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by weight and destination (flip page for price chart)\n----------------------\nPostmaster must load processed parcel onto shipping vehicle\n--- NOTE: toggle [TAB] -   to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от веса и региона назначения (см. таблицу на следующей странице)\n----------------------\nПогрузите подготовленную посылку в транспорт\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "Spring '72",
+      "target": "Весна 72-го"
+    },
+    {
+      "source": "> chat\n> report bugs\n> sneak peeks\n> playtest upcoming builds pre-release\n",
+      "target": "> общение\n> сообщить об ошибках\n> новости разработки\n> тестирование новых версий\n"
+    },
+    {
+      "source": "DELETE THIS ENTRY?",
+      "target": "УДАЛИТЬ ЭТУ ЗАПИСЬ?"
+    },
+    {
+      "source": "[NEW SAVE]",
+      "target": "[НОВОЕ СОХРАНЕНИЕ]"
+    },
+    {
+      "source": "Aug 04,'72",
+      "target": "04 авг. 72 г."
+    },
+    {
+      "source": "YES",
+      "target": "ДА"
+    },
+    {
+      "source": "The Jolly Urchin has not returned from her mail-delivery route. One resident claims they overheard a feline-like figure murmur: \"Thank you for sinking the little bastard\", during an offerring to the sea. Could this have been sabotage?\n",
+      "target": "«Весёлый сорванец» не вернулся из почтового рейса. Один местный житель утверждает, что во время подношения морю слышал, как некто похожий на кошку пробормотал: «Спасибо, что потопили этого мелкого паршивца». Неужели это саботаж?\n"
+    },
+    {
+      "source": "red roses",
+      "target": "красные розы"
+    },
+    {
+      "source": "definitely a pansy",
+      "target": "точно анютины глазки"
+    },
+    {
+      "source": "property of:",
+      "target": "владелец:"
+    },
+    {
+      "source": "BIRDS",
+      "target": "ПТИЦЫ"
+    },
+    {
+      "source": "raven",
+      "target": "ворон"
+    },
+    {
+      "source": "While advised to collaborate with neighbouring countries during trade negotiations, the Leader of Gardonia rather threatens to enact debilitating tariffs on all imported goods and mail. Postage costs could increase up to 250%.",
+      "target": "На торговых переговорах лидера Гардонии призвали сотрудничать с соседями, однако тот грозит ввести разорительные пошлины на все импортные товары и почту. Почтовые тарифы могут вырасти на 250 %."
+    },
+    {
+      "source": "Mail your max 250 character article, interview, recipe, or fable to the Editor at the following address:\n\nWayward Mariner\n2 Digi Discord Rd\nTronno, N.S.\n\n(your submission may be edited at the discretion of the Editor)\n",
+      "target": "Пришлите редактору заметку, интервью, рецепт или сказку объёмом до 250 знаков по адресу:\n\n«Непутёвый моряк»\nдор. Диджи-Дискорд, 2\nТронно, Н. С.\n\n(редакция оставляет за собой право править присланные материалы)\n"
+    },
+    {
+      "source": "boreal snaketail dragonfly",
+      "target": "северная стрекоза-дедка"
+    },
+    {
+      "source": "\"Sirens, monsters of the sea, ghost ships -- sailors share all sorts of fables\" retorted Cpt. John of the SS Heron, when asked of tall tales. \"And they're no joking matter...when you've been out there as long as I have...\" he trailed off wistfully.",
+      "target": "«Сирены, морские чудища, корабли-призраки... Чего только моряки не рассказывают!» — ответил капитан Джон с судна «Цапля» на вопрос о морских байках. «Но тут не до шуток... Когда столько лет проведёшь в море...» Он задумчиво умолк."
+    },
+    {
+      "source": "For Misha:\n\nmay you collect as many stamps as there are stars in the sky",
+      "target": "Для Миши:\n\nпусть у тебя будет столько марок, сколько звёзд на небе"
+    },
+    {
+      "source": "For the new Postmaster,\n\nMay you collect as many stamps as there are stars in the sky.   \n                   - M\n",
+      "target": "Новому начальнику почты\n\nПусть в твоей коллекции будет столько марок, сколько звёзд на небе.   \n                   М.\n"
+    },
+    {
+      "source": "tiger swallowtail butterfly",
+      "target": "тигровый парусник"
+    },
+    {
+      "source": "Athabalt dunes",
+      "target": "Дюны Атабальт"
+    },
+    {
+      "source": "I was making my usual route east, round Lonely Russ, when the gulls came. Descended like a plague upon my vessel, clawing and screeching. They got my good eye before I made a mad dash to the jib, no room for luffing, I rode a tailwind to safety.",
+      "target": "Шёл я, как обычно, на восток, огибая Одинокого Расса, и тут налетели чайки. Обрушились на судно, словно напасть: кричали, царапали. Здоровый глаз мне повредили, прежде чем я рванул к кливеру. Некогда было ослаблять парус, и я ушёл от них по ветру."
+    },
+    {
+      "source": "A) baby chick\nB) flying eagle\nC) egg hatching\nD) abstract art\nE) moth\nF) stuffed toy cat\nG) Rorschach test\nH) Definitely a pansy\n    \n  I) Free Postage\n\n\n\n\n<i>Mail in your guess to the Editor for a chance to win big!\n",
+      "target": "А) цыплёнок\nБ) летящий орёл\nВ) птенец вылупляется\nГ) абстракция\nД) мотылёк\nЕ) плюшевый кот\nЖ) тест Роршаха\nЗ) точно анютины глазки\n    \n  И) бесплатная пересылка\n\n\n\n\n<i>Пришлите свою догадку редактору и поборитесь за ценный приз!\n"
+    },
+    {
+      "source": "BASically FISH",
+      "target": "ОКУНЬ И КОМПАНИЯ"
+    },
+    {
+      "source": "CRITTERS",
+      "target": "ЖИВНОСТЬ"
+    },
+    {
+      "source": "evening\ngrosbeak",
+      "target": "вечерний\nдубонос"
+    },
+    {
+      "source": "water lily",
+      "target": "кувшинка"
+    },
+    {
+      "source": "Navigating the channel north between Urowice and New Simcoe can be challenging due to the rogue icebergs and many hidden submerged rocks. Shipwrecks from as far back as the 1700s have been found, with the HMS Maiden's Folly among them.",
+      "target": "Плавание по северному проливу между Уровице и Нью-Симко затрудняют внезапно появляющиеся айсберги и многочисленные скрытые под водой скалы. Здесь находили останки судов, затонувших ещё в XVIII веке, в том числе HMS «Ошибка девы»."
+    },
+    {
+      "source": "loon",
+      "target": "гагара"
+    },
+    {
+      "source": "blue cornflower",
+      "target": "синий василёк"
+    },
+    {
+      "source": "For the new Postmaster,\n\nMay you collect as many stamps as there are stars in the sky.\t\n\t\t   - M\n",
+      "target": "Новому начальнику почты\n\nПусть в твоей коллекции будет столько марок, сколько звёзд на небе.\t\n\t\t   М.\n"
+    },
+    {
+      "source": "lac profond, verbois",
+      "target": "озеро Профон, Вербуа"
+    },
+    {
+      "source": "There have been murmurs trickling through the KAN-Post union that workers may go on strike this year after finding wage increases lacking.  \"The postal system is a silent cog that keeps commerce running\", the union rep Mark Johnson states evasively.",
+      "target": "В профсоюзе KAN-Post ходят слухи о возможной забастовке в этом году: обещанная прибавка к зарплате оказалась слишком скромной. «Почта — незаметный винтик, без которого не крутится вся торговля», — уклончиво заявил представитель профсоюза Марк Джонсон."
+    },
+    {
+      "source": "bear lake, new simcoe",
+      "target": "Медвежье озеро, Нью-Симко"
+    },
+    {
+      "source": "Emerald Lake, Jaszke",
+      "target": "Изумрудное озеро, Яшке"
+    },
+    {
+      "source": "SECRETS",
+      "target": "СЕКРЕТЫ"
+    },
+    {
+      "source": "stag beetle",
+      "target": "жук-олень"
+    },
+    {
+      "source": "sunflowers",
+      "target": "подсолнухи"
+    },
+    {
+      "source": "LANDSCAPES",
+      "target": "ПЕЙЗАЖИ"
+    },
+    {
+      "source": "northern\nshrike",
+      "target": "северный\nсорокопут"
+    },
+    {
+      "source": "<u>Gambler's Straight</u>: Good nighttime flounder gigging\n\n<u>NE coast of Port Zee</u>: Pretty decent crabbing location\n\n<u>Shattered Cove, Urowice</u>: Halibut \n\n<u>Channel between Ste. Leon & E. Zed</u>: Malian Cod abundant in the late summer",
+      "target": "<u>Пролив Игрока</u>: ночью хорошо бить камбалу острогой\n\n<u>Северо-восточное побережье Порт-Зи</u>: неплохое место для ловли крабов\n\n<u>Разбитая бухта, Уровице</u>: палтус \n\n<u>Пролив между Сент-Леоном и Восточным Зедом</u>: в конце лета много малианской трески"
+    },
+    {
+      "source": "PROTOTYPE",
+      "target": "ПРОТОТИП"
+    },
+    {
+      "source": "hairy woodpecker",
+      "target": "волосатый дятел"
+    },
+    {
+      "source": "moss rock, tator isles",
+      "target": "Мшистая скала, острова Тейтор"
+    },
+    {
+      "source": "trillium",
+      "target": "триллиум"
+    },
+    {
+      "source": "Have you heard about SQC and their stamp collecting rewards program? Club members who complete 1, 3, and 6 pages in the SQC collections book will receive new collection pages as rewards in the mail! One step closer to collecting them all!\n",
+      "target": "Слышали о программе поощрения филателистов от SQC? Соберите 1, 3 или 6 полных страниц альбома SQC, и клуб пришлёт вам новые страницы по почте! Ещё один шаг к полному собранию!\n"
+    },
+    {
+      "source": "As-the-gull-flies west of Peggy's beacon, following the shores of the Malian's deadly waves, there be a mystical Bay. The tides transform the landscape to the rise and fall of our moon, with a passion I've never seen before! What a sight to behold!",
+      "target": "К западу от маяка Пегги, если лететь по прямой, как чайка, у берегов, о которые бьются смертоносные волны Малианского океана, есть чудесная бухта. Приливы и отливы преображают её вслед за восходом и заходом Луны с невиданной мною прежде силой! Диво дивное!"
+    },
+    {
+      "source": "KNITS",
+      "target": "ВЯЗАНЫЕ УЗОРЫ"
+    },
+    {
+      "source": "MISC CONT'D",
+      "target": "РАЗНОЕ (ПРОД.)"
+    },
+    {
+      "source": "red cone flower",
+      "target": "пурпурная эхинацея"
+    },
+    {
+      "source": "bluejay",
+      "target": "голубая сойка"
+    },
+    {
+      "source": "puffin",
+      "target": "тупик"
+    },
+    {
+      "source": "mourning doves",
+      "target": "плачущие горлицы"
+    },
+    {
+      "source": "Meadow anemone",
+      "target": "ветреница луговая"
+    },
+    {
+      "source": "canada goose",
+      "target": "канадская казарка"
+    },
+    {
+      "source": "PATTERNS",
+      "target": "УЗОРЫ"
+    },
+    {
+      "source": "devil's paintbrush",
+      "target": "оранжевая ястребинка"
+    },
+    {
+      "source": "sneezeweed",
+      "target": "гелениум"
+    },
+    {
+      "source": "Centennial ridge, New Simcoe",
+      "target": "Столетний хребет, Нью-Симко"
+    },
+    {
+      "source": "cardinal",
+      "target": "кардинал"
+    },
+    {
+      "source": "trout lily",
+      "target": "кандык американский"
+    },
+    {
+      "source": "owl",
+      "target": "сова"
+    },
+    {
+      "source": "Legend has it that the three Isles of Tator (Spud, Big Yuke, & Russet) were once one contiguous island before battle took place between two mad sea monsters, shattering the isle forevermore. Who knows what could still lurk beneath the depths...",
+      "target": "По легенде, три острова Тейтор (Спад, Большой Юк и Рассет) некогда составляли единый остров. Но два обезумевших морских чудовища сошлись здесь в битве и навеки раскололи сушу. Кто знает, что до сих пор таится в глубинах..."
+    },
+    {
+      "source": "all collected stamps will be forfeit",
+      "target": "все собранные марки будут утрачены"
+    },
+    {
+      "source": "Monarch butterfly",
+      "target": "бабочка-монарх"
+    },
+    {
+      "source": "Start",
+      "target": "Играть"
+    },
+    {
+      "source": "Settings",
+      "target": "Опции"
+    },
+    {
+      "source": "DATE",
+      "target": "ДАТА"
+    },
+    {
+      "source": "Support development on <b>patreon",
+      "target": "Поддержать проект на <b>Patreon"
+    },
+    {
+      "source": "CLICK TO START",
+      "target": "НАЖМИТЕ, ЧТОБЫ НАЧАТЬ"
+    },
+    {
+      "source": "The Postmaster\nPeggy's Point Lighthouse\nPeggy's Cove,\nNew Simcoe",
+      "target": "Начальнику почты\nМаяк на мысе Пегги\nБухта Пегги,\nНью-Симко"
+    },
+    {
+      "source": "<sup>The</sup> General Store",
+      "target": "<sup>Лавка</sup> всякой всячины"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by weight and destination \n----------------------\nEnsure the parcel is loaded onto the correct shipping route for intended destination\n--- NOTE: toggle [TAB] --  to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от веса и региона назначения\n----------------------\nПогрузите посылку в транспорт нужного маршрута\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "Any info to:\nTarn Ishta\n23 Erd St\nAedan, T.I.\n",
+      "target": "Сведения присылайте по адресу:\nТарн Ишта\nул. Эрд, 23\nЭйдан, О. Т.\n"
+    },
+    {
+      "source": "Need an accountant right away? We got you covered! Pro services and great deals await! Personal income tax filings only 25$ and Year-End Reports for $150! \n\nDirect all inquires to 237 Local Dr, Tronno.",
+      "target": "Срочно нужен бухгалтер? Мы к вашим услугам! Профессиональная помощь по выгодным ценам. Декларация о доходах всего за $25, годовой отчёт за $150!\n\nОбращайтесь: пр-д Локал, 237, Тронно."
+    },
+    {
+      "source": "ENROLL AT AEDAN UNI!",
+      "target": "ПОСТУПАЙТЕ В УНИВЕРСИТЕТ ЭЙДАНА!"
+    },
+    {
+      "source": "\"TORRENT\"",
+      "target": "«ТОРРЕНТ»"
+    },
+    {
+      "source": "18 Peony Lane, Port Debit\n",
+      "target": "Пионовый переулок, 18, Порт-Дебит\n"
+    },
+    {
+      "source": "submitted by KaboomT\n",
+      "target": "прислал KaboomT\n"
+    },
+    {
+      "source": "** EXTRA STAMP COLLECTION PAGE\n\nDRAG ONTO COLLECTIONS BOOK TO ADD",
+      "target": "** ДОПОЛНИТЕЛЬНАЯ СТРАНИЦА КОЛЛЕКЦИИ\n\nПЕРЕТАЩИТЕ НА АЛЬБОМ МАРОК"
+    },
+    {
+      "source": "** EXTRA STAMP STORAGE PAGE **\n\nDRAG ONTO COLLECTIONS BOOK TO ADD",
+      "target": "** ДОПОЛНИТЕЛЬНАЯ СТРАНИЦА ДЛЯ МАРОК **\n\nПЕРЕТАЩИТЕ НА АЛЬБОМ МАРОК"
+    },
+    {
+      "source": "ELECTRIFY YOUR ORGANIZATION",
+      "target": "ПОРЯДОК НА ЭЛЕКТРОТЯГЕ!"
+    },
+    {
+      "source": "TOMORROW'S MARINE TRAFFIC:",
+      "target": "ЗАВТРАШНИЕ МАРШРУТЫ СУДОВ:"
+    },
+    {
+      "source": "Submitted by Cyclone",
+      "target": "Прислал Cyclone"
+    },
+    {
+      "source": "Try our Triple Cheese Rambo Burger, now at Jessie’s Joint for only $12.99! Great for big lunches or on the go. \n\nVisit Jessie’s Joint at 49 West Duke Ave, Port Debit.",
+      "target": "Попробуйте бургер «Рэмбо» с тройной порцией сыра в кафе Джесси всего за $12.99! Сытный обед на месте или на ходу.\n\nЖдём вас: просп. Вест-Дюк, 49, Порт-Дебит."
+    },
+    {
+      "source": "Hoppla20",
+      "target": "Hoppla20"
+    },
+    {
+      "source": "Fables of the Fleet",
+      "target": "Морские байки"
+    },
+    {
+      "source": "Of WAVES & WHISPERS",
+      "target": "О ВОЛНАХ И ШЁПОТЕ"
+    },
+    {
+      "source": "Why don’t they make the 75c stamp anymore?! I’ve only ever seen two: one on discarded package wrapping in a dumpster--don’t ask--and on the Postmaster’s desk! One of these days, I might pay them for it. Sincerely, an avid Stamp Collector.",
+      "target": "Почему больше не выпускают марки по 75 центов?! Я видел лишь две: одну на обёртке посылки в мусорном баке (не спрашивайте!), другую на столе начальника почты! Как-нибудь выкуплю её у него. С уважением, заядлый филателист."
+    },
+    {
+      "source": "Serpent coil 'round my hand,\nseek we distant, dryer land,\nas the storms up-roil so,\nand we by howling canvas go,\nhold me gently, scale to skin,\ntogether may we 'scape this din.\nSoon our sail shall reach its end;\nbe it not ours, my coiled friend.\n",
+      "target": "Обвей ладонь кольцом, змея,\nНас ждёт далёкая земля.\nБушует шторм, валы ревут,\nНас паруса сквозь гул несут.\nПрижмись ко мне чешуёй,\nСпасёмся вместе мы с тобой.\nПлаванье скоро придёт к концу,\nПусть не жизнь, мой верный друг.\n"
+    },
+    {
+      "source": "Looking for pen pal!",
+      "target": "Ищу друга по переписке!"
+    },
+    {
+      "source": "<i>[First/Last Name]\n[Street Address]</i>\n<b>Tronno</b>\nNew Simcoe",
+      "target": "<i>[Имя и фамилия]\n[Улица и дом]</i>\n<b>Тронно</b>\nНью-Симко"
+    },
+    {
+      "source": "Gambler's Straight SE of Spud Isle, NW of Big Yuke Isle: low water level warning.\n\nWind SW 15 knots, light cloud cover.",
+      "target": "Пролив Игрока к юго-востоку от острова Спад и к северо-западу от острова Большой Юк: предупреждение о низком уровне воды.\n\nВетер юго-западный, 15 узлов, небольшая облачность."
+    },
+    {
+      "source": "Clear skies, wind NW 10 knots reducing to light by the evening.\n\nGreat day for fishing, bring your sunhats!",
+      "target": "Ясное небо, северо-западный ветер 10 узлов, к вечеру ослабеет.\n\nОтличный день для рыбалки, не забудьте панамы!"
+    },
+    {
+      "source": "SOLD OUT",
+      "target": "РАСПРОДАНО"
+    },
+    {
+      "source": "by S. Walters\n\nSweet sorbet sunset\nA tidal, sly wave whispers\nbecause of the stone\n\nBreathtaking sunset\nA second, sly wave whispers\nbetrayed by the stone\n",
+      "target": "С. Уолтерс\n\nЗакат, как сорбет,\nВолна лукаво шепчет\nПо воле камня.\n\nЧудесный закат,\nШепчет другая волна,\nКамнем предана.\n"
+    },
+    {
+      "source": "It's following me. Every night as I walk home from the factory, a coated figure walks behind me. It tries to hide in the crowds, but I recognize its inhuman shuffle, like it's only mimicking how we walk. I wonder how fast it will be when it pounces.",
+      "target": "Оно преследует меня. Каждую ночь по дороге домой с фабрики за мной идёт некто в плаще. Оно пытается затеряться в толпе, но я узнаю его нечеловеческую шаркающую походку: будто оно лишь подражает людям. Интересно, насколько быстрым оно окажется, когда бросится на меня."
+    },
+    {
+      "source": "Jane's Flowers",
+      "target": "Цветочная лавка Джейн"
+    },
+    {
+      "source": "jane's key lime pie",
+      "target": "лаймовый пирог Джейн"
+    },
+    {
+      "source": "TAX EVADER ON THE RUN",
+      "target": "НЕПЛАТЕЛЬЩИК НАЛОГОВ В БЕГАХ"
+    },
+    {
+      "source": "We are happy to annouce the Nuptials of Brianna and Lilly, childhood best friends to the end!  Wishing them a wonderful journey as they build their new life together.\n\nCongratulations to \nthe newly weds!",
+      "target": "С радостью сообщаем о свадьбе Брианны и Лилли, неразлучных подруг с детства! Пусть их новая совместная жизнь будет полна счастья.\n\nПоздравляем\nмолодожёнов!"
+    },
+    {
+      "source": "summer '72\nAll shipping routes",
+      "target": "лето 72-го\nВсе почтовые маршруты"
+    },
+    {
+      "source": "Vendors, games, and a live performance from Miss No-Miss, the knife-throwing clown! Ride our famous sea-monster merry-go-round, or enjoy our local breweries! Fun for the whole family! Tickets still available!",
+      "target": "Торговые лавки, игры и выступление клоунессы Мисс Без Промаха, мастерицы метания ножей! Прокатитесь на знаменитой карусели с морскими чудищами или попробуйте пиво местных пивоварен! Развлечение для всей семьи! Билеты ещё есть!"
+    },
+    {
+      "source": "PEGGY'S POST REVIEW 5/5",
+      "target": "ОТЗЫВ О ПОЧТЕ ПЕГГИ: 5/5"
+    },
+    {
+      "source": "coming soon...",
+      "target": "скоро..."
+    },
+    {
+      "source": "to the Tronno Police Department. Last seen at 237 Local Dr. around 10am yesterday wearing a black hoodie.",
+      "target": "в полицию Тронно. В последний раз его видели вчера около 10 утра у дома 237 по проезду Локал в чёрной толстовке."
+    },
+    {
+      "source": "\"by and large\" - overall, you've considered both tail and headwinds\n\"scuttlebutt\" - water cask gossip\n\"three sheets to the wind\" - piss drunk\n\"between the devil and the deep blue sea\" - dilemma with only bad options\n",
+      "target": "«И к ветру, и по ветру»: в общем и целом, с учётом всех обстоятельств\n«Сплетни у бочки»: матросские пересуды у бочки с водой\n«Три шкота по ветру»: пьян вдрызг\n«Между дьяволом и морской пучиной»: выбор из двух зол\n"
+    },
+    {
+      "source": "submitted by Rdishong03",
+      "target": "прислал Rdishong03"
+    },
+    {
+      "source": "with the",
+      "target": "с"
+    },
+    {
+      "source": "Heavy fog implies visibility less than 1 nautical mile.\n\nLight wind early, wind gusts up to 10 knots later afternoon.",
+      "target": "При густом тумане видимость составляет менее 1 морской мили.\n\nУтром слабый ветер, во второй половине дня порывы до 10 узлов."
+    },
+    {
+      "source": "FYI: Maritime slang",
+      "target": "К СВЕДЕНИЮ: морской жаргон"
+    },
+    {
+      "source": "POSTAGE DESIGN CONTEST",
+      "target": "КОНКУРС ДИЗАЙНА ПОЧТОВЫХ МАРОК"
+    },
+    {
+      "source": "Scale to skin (SFW)",
+      "target": "Чешуя и кожа (без непристойностей)"
+    },
+    {
+      "source": "The bird collection",
+      "target": "Коллекция птиц"
+    },
+    {
+      "source": "MUSINGS OF A collector",
+      "target": "РАЗМЫШЛЕНИЯ коллекционера"
+    },
+    {
+      "source": "<color=#EDE6CB>The Wayward Mariner</color>",
+      "target": "<color=#EDE6CB>Непутёвый моряк</color>"
+    },
+    {
+      "source": "Tomorrow's paper, forecasting routes",
+      "target": "Завтрашняя газета с прогнозом рейсов"
+    },
+    {
+      "source": "\rOver a year has passed since the infamous increase in postage costs; citizens seem to have quelled most of their anger, but some report unease at the prospect that prices may rise again soon. KAN-POST urges citizens to mail complaints as they arise.",
+      "target": "\rПрошло больше года с печально известного повышения почтовых тарифов. Возмущение граждан в основном улеглось, но кое-кто тревожится, что цены скоро снова вырастут. KAN-Post призывает граждан присылать жалобы по почте."
+    },
+    {
+      "source": "The Fisherman's Log",
+      "target": "Дневник рыбака"
+    },
+    {
+      "source": "When I had a package shipped the other day, my child came with me. They were too small to see over the counter, but quite liked the methodical, quiet Postmaster working in the lighthouse. They said they’d like to be just like them when they grow up!",
+      "target": "Недавно я пришёл отправить посылку вместе с ребёнком. Ему ещё не видно ничего поверх стойки, но спокойная, размеренная работа начальника почты в маяке ему очень понравилась. Сказал, что, когда вырастет, хочет стать таким же!"
+    },
+    {
+      "source": "WARNING:  potentially hazardous marine weather is imminent. Mariners advised to remain ashore.",
+      "target": "ПРЕДУПРЕЖДЕНИЕ: ожидается опасная для судоходства погода. Морякам рекомендуется оставаться на берегу."
+    },
+    {
+      "source": "for only",
+      "target": "всего за"
+    },
+    {
+      "source": "KAN-Post wants to feature YOUR art on new postage designs!\n\n\nMail submissions to KAN-Post HQ, 24 Pigeon Lane, Tronno by the end of the month for your chance to win.\n",
+      "target": "KAN-Post хочет украсить новые марки ВАШИМИ рисунками!\n\n\nЧтобы побороться за победу, отправьте работы до конца месяца в штаб-квартиру KAN-Post: пер. Пиджон, 24, Тронно.\n"
+    },
+    {
+      "source": "VOL. 4, NO.X",
+      "target": "ТОМ 4, № X"
+    },
+    {
+      "source": "Tales of the tidewalker",
+      "target": "Байки странника приливов"
+    },
+    {
+      "source": "Nautical Forecast\n",
+      "target": "Прогноз погоды на море\n"
+    },
+    {
+      "source": "ANNUAL TRONNO SUMMER FESTIVAL THIS WEEKEND!",
+      "target": "ЕЖЕГОДНЫЙ ЛЕТНИЙ ФЕСТИВАЛЬ ТРОННО В ЭТИ ВЫХОДНЫЕ!"
+    },
+    {
+      "source": "Central Clocktower, W.Zed",
+      "target": "Центральная часовая башня, Западный Зед"
+    },
+    {
+      "source": "GARDONIA TARIFF THREATS",
+      "target": "ГАРДОНИЯ ГРОЗИТ ПОШЛИНАМИ"
+    },
+    {
+      "source": "E.ZED to FORTIER wind E 25 knots with gusts to 35 along coast.\n\nPORT ZEE to JASZKE wind NE 15 knots.",
+      "target": "ВОСТОЧНЫЙ ЗЕД — ФОРТЬЕ: восточный ветер 25 узлов, порывы до 35 у берега.\n\nПОРТ-ЗИ — ЯШКЕ: северо-восточный ветер 15 узлов."
+    },
+    {
+      "source": "- since 1894 -",
+      "target": "- с 1894 года -"
+    },
+    {
+      "source": "BELOVED DINGHY SINKS?!",
+      "target": "ЛЮБИМАЯ ШЛЮПКА ЗАТОНУЛА?!"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\nPostmaster authorized to reject parcels or ship them another day<sup>*\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\nНачальнику почты разрешено возвращать посылки отправителям или отправлять их в другой день<sup>*\n"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\n\n\n\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\n\n\n\n"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\nBoth parcel weight and destination must now be factored into postage costs.\n\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\nТеперь при расчёте почтового тарифа нужно учитывать вес и регион назначения посылки.\n\n"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\nBoth parcel weight and destination must  be factored into new postage costs.\n\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\nПри расчёте новых почтовых тарифов нужно учитывать вес и регион назначения посылки.\n\n"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\n\nAll parcels over 1000g are subject to a $3.00 surcharge in addition to the \"750 - 999g\" cost*\n\n*EXCEPTION: parcels sent to Verbois are subject to a $4.00 surcharge instead\n\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\n\nЗа посылки тяжелее 1000 г взимается доплата $3.00 сверх тарифа «750 - 999 г»*\n\n*ИСКЛЮЧЕНИЕ: для Вербуа доплата составляет $4.00\n\n"
+    },
+    {
+      "source": "Ensure destination city is on route",
+      "target": "Убедитесь, что маршрут проходит через город назначения"
+    },
+    {
+      "source": "Whispers of the Sea",
+      "target": "Шёпот моря"
+    },
+    {
+      "source": "Ensure parcels are loaded onto correct shipping route",
+      "target": "Грузите посылки в транспорт нужного маршрута"
+    },
+    {
+      "source": "Overweight parcels can now be accepted.",
+      "target": "Теперь разрешено принимать тяжёлые посылки."
+    },
+    {
+      "source": "fresh cut seasonal florals\ncustom arrangements\n\n",
+      "target": "свежесрезанные сезонные цветы\nбукеты на заказ\n\n"
+    },
+    {
+      "source": "The STAMP QUEST CLUB",
+      "target": "КЛУБ «ОХОТА ЗА МАРКАМИ»"
+    },
+    {
+      "source": "Over open water, seas 1 metre building. Wave heights may vary considerably due to shoreline and depth effects.",
+      "target": "В открытом море высота волн 1 м и продолжает увеличиваться. Высота волн может заметно меняться в зависимости от глубины и очертаний береговой линии."
+    },
+    {
+      "source": "1 can condensed milk\t 6 tbsp sugar\n1/2 cup key lime juice\t 4 eggs\n1/2 tsp cream of tartar\n\nBeat egg whites stiff, adding sugar and cream of tartar. Fold into wet mixture, put into baked pie shell, and bake till golden brown at 350 degrees F\n",
+      "target": "1 банка сгущёнки\t 6 ст. л. сахара\n1/2 стакана сока лайма\t 4 яйца\n1/2 ч. л. винного камня\n\nВзбейте белки до крепких пиков, добавляя сахар и винный камень. Осторожно вмешайте в жидкую смесь, выложите в выпеченную основу пирога и выпекайте до золотистой корочки при 175 °C.\n"
+    },
+    {
+      "source": "\"Gotta be a Hoppla!\"",
+      "target": "«Только Hoppla!»"
+    },
+    {
+      "source": "POSTaGE COSTS to RISE?!",
+      "target": "ПОЧТОВЫЕ ТАРИФЫ СНОВА ВЫРАСТУТ?!"
+    },
+    {
+      "source": "Don't miss out on Delta Haze's debut performance of their new album 'Soundwaves'  the first Friday of next month at the iconic Tempo Terrace in downtown Tronno. Tickets on sale now, get yours before they're sold out!",
+      "target": "Не пропустите премьеру нового альбома «Звуковые волны» группы Delta Haze в первую пятницу следующего месяца на легендарной сцене «Темпо-Террас» в центре Тронно. Билеты уже в продаже, успейте купить!"
+    },
+    {
+      "source": "AUG. X, 1972",
+      "target": "АВГ. X, 1972"
+    },
+    {
+      "source": "LOST DOG\n",
+      "target": "ПРОПАЛА СОБАКА\n"
+    },
+    {
+      "source": "*************\nDrag & Drop notes onto rulebook to update rules\n*************",
+      "target": "*************\nПеретащите записки на книгу правил, чтобы внести изменения\n*************"
+    },
+    {
+      "source": "Delta Haze headlining tronno's tempo terrace",
+      "target": "Delta Haze: главные гости «Темпо-Террас» в Тронно"
+    },
+    {
+      "source": "Clear skies, wind west 15 knots reducing to light by the evening.\n\nGreat day for fishing, bring your sunhats!",
+      "target": "Ясное небо, западный ветер 15 узлов, к вечеру ослабеет.\n\nОтличный день для рыбалки, не забудьте панамы!"
+    },
+    {
+      "source": "IFM: EXCLUSIVE EXCERPT",
+      "target": "IFM: ЭКСКЛЮЗИВНЫЙ ОТРЫВОК"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by Parcel's destination (flip page for price chart)\n----------------------\nPostmaster must load processed parcel onto shipping vehicle\n--- NOTE: toggle [TAB] --  to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от региона назначения (см. таблицу на следующей странице)\n----------------------\nПогрузите подготовленную посылку в транспорт\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "(Am  Dm  Em  Am)\nThere once was a sailor\nwho never grew old (oh no)\nHe rode the breath of the wind.\nAnd even though one day\nHe never came home (oo-ooh)\nYou can hear his sails in the din.\n\nChorus:\nThe open sea, calls to me x2",
+      "target": "(Am  Dm  Em  Am)\nЖил на свете моряк,\nНе старел никогда (о нет),\nВетер его вдаль уносил.\nНо однажды домой\nОн не вернулся (у-у),\nСквозь шум ещё слышны его паруса.\n\nПрипев:\nМоре меня зовёт! (×2)"
+    },
+    {
+      "source": "Hello! My name is Hia Tulny, I live in downtown Aeden, and I'm looking to start a correspondense with a friendly stranger. I enjoy books and trees and chess and I'm trying to learn to paint. Please write back if we have anything in common!\n",
+      "target": "Привет! Меня зовут Хиа Тулни, я живу в центре Эйдана и хочу завести друга по переписке. Люблю книги, деревья и шахматы, учусь рисовать. Напишите мне, если у нас есть что-то общее!\n"
+    },
+    {
+      "source": "have a story to share?",
+      "target": "есть интересная история?"
+    },
+    {
+      "source": "AUTO POSTAGE SORTER",
+      "target": "АВТОМАТИЧЕСКИЙ СОРТИРОВЩИК МАРОК"
+    },
+    {
+      "source": "EST.",
+      "target": "ОСНОВАН"
+    },
+    {
+      "source": "Delta Haze - Open Sea",
+      "target": "Delta Haze: «Открытое море»"
+    },
+    {
+      "source": "CONGRATS BRI & LILlY!",
+      "target": "ПОЗДРАВЛЯЕМ БРИ И ЛИЛЛИ!"
+    },
+    {
+      "source": "JESSIE'S JOINT GRAND OPENING THIS SUNDAY!",
+      "target": "КАФЕ ДЖЕССИ ТОРЖЕСТВЕННО ОТКРЫВАЕТСЯ В ВОСКРЕСЕНЬЕ!"
+    },
+    {
+      "source": "what is this stamp?",
+      "target": "что это за марка?"
+    },
+    {
+      "source": "All parcels require postage affixed to ship\n----------------------\nPostage cost is determined by weight and destination (flip page for price chart)\n----------------------\nPostmaster must load processed parcel onto shipping vehicle\n--- NOTE: toggle [TAB] --  to access shipping\n",
+      "target": "Для отправки на посылку нужно наклеить марки\n----------------------\nТариф зависит от веса и региона назначения (см. таблицу на следующей странице)\n----------------------\nПогрузите подготовленную посылку в транспорт\n--- ПОДСКАЗКА: [TAB] открывает схему отправки\n"
+    },
+    {
+      "source": "*exceptions apply\n",
+      "target": "*возможны исключения\n"
+    },
+    {
+      "source": "Maritime horror stories",
+      "target": "Морские ужасы"
+    },
+    {
+      "source": "PRICE: X DOLLAR",
+      "target": "ЦЕНА: X ДОЛЛАРОВ"
+    },
+    {
+      "source": "SUSPECT IS ARMED AND DANGEROUS. IF SEEN, DO NOT APPROACH. Report any info to the Tronno Police Department. Last seen at 237 Local Dr. around 10am yesterday wearing a black hoodie.",
+      "target": "ПОДОЗРЕВАЕМЫЙ ВООРУЖЁН И ОПАСЕН. ПРИ ВСТРЕЧЕ НЕ ПРИБЛИЖАЙТЕСЬ. Любые сведения сообщайте полиции Тронно. В последний раз его видели вчера около 10 утра у дома 237 по проезду Локал в чёрной толстовке."
+    },
+    {
+      "source": "Marine Biology and Environmental Science degrees of the finest caliber! \n\nOfferring extra-curriculars including, but not limited to, boating and sailing, as well as highly-sought student internships on our potato farms. ",
+      "target": "Первоклассное образование в области морской биологии и экологии!\n\nВнеучебные занятия, в том числе управление лодками и парусный спорт, а также востребованные стажировки на наших картофельных фермах."
+    },
+    {
+      "source": "Tales of the Deep",
+      "target": "Сказания о глубинах"
+    },
+    {
+      "source": "KAN-POST TO STRIKE?!",
+      "target": "ЗАБАСТОВКА В KAN-POST?!"
+    },
+    {
+      "source": "JUST-IN-TIME PHOTOGRAPHY",
+      "target": "ФОТОСТУДИЯ JUST-IN-TIME"
+    },
+    {
+      "source": "    KAN-Post Notice:\n\n\n\nOverweight parcels can now be accepted. *Exceptions may apply\n\n",
+      "target": "    Уведомление KAN-Post:\n\n\n\nТеперь разрешено принимать тяжёлые посылки. *Возможны исключения\n\n"
+    },
+    {
+      "source": "AD: LTE ACCOUNTING",
+      "target": "РЕКЛАМА: LTE ACCOUNTING"
+    },
+    {
+      "source": "Quit",
+      "target": "Выход"
+    },
+    {
+      "source": "SPACE/CLICK HERE TO START",
+      "target": "ПРОБЕЛ / ЩЕЛЧОК: НАЧАТЬ"
+    },
+    {
+      "source": "[TAB] to esc",
+      "target": "[TAB] для выхода"
+    },
+    {
+      "source": "MODE",
+      "target": "РЕЖИМ"
+    },
+    {
+      "source": "issued to station:\t\t\tDate:",
+      "target": "выдано отделению:\t\t\tДата:"
+    },
+    {
+      "source": "click to interact\nhold to hold item",
+      "target": "нажмите для действия\nудерживайте, чтобы взять предмет"
+    },
+    {
+      "source": "flip shipping blueprints",
+      "target": "перевернуть схему отправки"
+    },
+    {
+      "source": "<b>REMARKS</b>: 100 parcels shipped since assuming the post office, $75 in loans, $14 in funds. Lighthouse remains untraversed past the main floor, substantial repairs required.",
+      "target": "<b>ПРИМЕЧАНИЯ</b>: С начала работы на почте отправлено 100 посылок, долг $75, остаток средств $14. Верхние этажи маяка ещё не обследованы. Требуется серьёзный ремонт."
+    },
+    {
+      "source": "lightkeeper log card",
+      "target": "карточка смотрителя маяка"
+    },
+    {
+      "source": "<b>DISCLAIMER: </b>This game is in active development -- we can't guarantee that your save file will be compatible with future updates (at this stage). If you <i>really</i> don't want to lose a save file, download and be wary of updates instead of playing in browser.",
+      "target": "<b>ПРЕДУПРЕЖДЕНИЕ: </b>Игра находится в активной разработке. На данном этапе мы не можем гарантировать совместимость ваших сохранений с будущими обновлениями. Если вы <i>действительно</i> не хотите потерять сохранение, скачайте игру и с осторожностью устанавливайте обновления, а не играйте в браузере."
+    },
+    {
+      "source": "LAST UPDATED",
+      "target": "ОБНОВЛЕНО"
+    },
+    {
+      "source": "<b>SIDE EFFECTS MAY INCLUDE: </b>\nthe act of sorting, stamping, and shipping parcels, bleeding into your dreams during sleep; nostalgic longing; sleep deprivation; an inner sense of calm; and/or romantic(?) feelings towards irl postboxes. \n\nBatteries not included.",
+      "target": "<b>ПОБОЧНЫЕ ЭФФЕКТЫ: </b>\nвам могут сниться сортировка, наклеивание марок и отправка посылок; возможны приступы ностальгии, недосып, душевное спокойствие и/или романтические (?) чувства к настоящим почтовым ящикам.\n\nБатарейки в комплект не входят."
+    },
+    {
+      "source": "rotate held item",
+      "target": "повернуть предмет в руках"
+    },
+    {
+      "source": "Cheats",
+      "target": "Читы"
+    },
+    {
+      "source": "<b>WARNING: </b>",
+      "target": "<b>ВНИМАНИЕ: </b>"
+    },
+    {
+      "source": "Peggy's Cove\t    Aug,1972",
+      "target": "Бухта Пегги\t    август 1972 г."
+    },
+    {
+      "source": "<b>REMARKS</b>: 1522 parcels shipped since assuming the post office, $75.00 in loans, $14.00 in funds. Lighthouse remains untraversed past the main floor, substantial repairs required.",
+      "target": "<b>ПРИМЕЧАНИЯ</b>: С начала работы на почте отправлено 1522 посылки, долг $75.00, остаток средств $14.00. Верхние этажи маяка ещё не обследованы. Требуется серьёзный ремонт."
+    },
+    {
+      "source": "SAVE FILE\nUPLOAD &\nDOWNLOAD",
+      "target": "ИМПОРТ\nЭКСПОРТ"
+    },
+    {
+      "source": "<b>WARNING: </b>This entry might not be compatible with the current game version. Expect unexpected behaviour. Deleting entry recommended.",
+      "target": "<b>ВНИМАНИЕ: </b>Это сохранение может быть несовместимо с текущей версией игры. Возможны сбои. Рекомендуется удалить запись."
+    },
+    {
+      "source": "<b>REMARKS</b>: 0 parcels shipped since assuming the post office, $0 in loans, $0 in funds. Lighthouse remains untraversed past the main floor, substantial repairs required.",
+      "target": "<b>ПРИМЕЧАНИЯ</b>: С начала работы на почте отправлено 0 посылок, долг $0, остаток средств $0. Верхние этажи маяка ещё не обследованы. Требуется серьёзный ремонт."
+    },
+    {
+      "source": "printed by digitarium inc.",
+      "target": "напечатано компанией Digitarium Inc."
+    },
+    {
+      "source": "Quit\n",
+      "target": "Выход\n"
+    },
+    {
+      "source": "NO.",
+      "target": "№"
+    },
+    {
+      "source": "DELETE ENTRY",
+      "target": "УДАЛИТЬ"
+    },
+    {
+      "source": "TIME",
+      "target": "ВРЕМЯ"
+    },
+    {
+      "source": "7-DAY STORY MODE",
+      "target": "7-ДНЕВНЫЙ СЮЖЕТНЫЙ РЕЖИМ"
+    },
+    {
+      "source": "ENDLESS MODE",
+      "target": "БЕСКОНЕЧНЫЙ РЕЖИМ"
+    },
+    {
+      "source": "Recommended gameplay loop, start here!",
+      "target": "Рекомендуем начать с этого режима!"
+    },
+    {
+      "source": "For players who want to jump into an experimental, endless mail sorting experience, skipping the 7-day difficulty ramp",
+      "target": "Для тех, кто хочет сразу перейти к экспериментальной бесконечной сортировке почты без постепенного повышения сложности в течение первых семи дней."
+    },
+    {
+      "source": "To the new owner of Peggy's Post,\n\nYou have an outstanding balance of $50.00 on your BH-123-875 account. \nIf you're unable to make the full payment in 7 days time, we will be forced to foreclose on the lighthouse.\n\nLooking forward to it!\n\n- Harland & Sons, EZ Loans Ltd.",
+      "target": "Новому владельцу «Почты Пегги»!\n\nПо вашему счёту BH-123-875 числится долг в размере $50.00.\nЕсли вы не погасите всю сумму в течение 7 дней, мы будем вынуждены забрать маяк за долги.\n\nС нетерпением этого ждём!\n\n- Harland & Sons, EZ Loans Ltd."
+    },
+    {
+      "source": "flip blueprints ->",
+      "target": "перевернуть чертёж ->"
+    },
+    {
+      "source": "AUG",
+      "target": "АВГ"
+    },
+    {
+      "source": "outbuilding design for the light station grounds of\n",
+      "target": "проект хозяйственной постройки для территории маяка\n"
+    },
+    {
+      "source": "Click dog-eared corners to flip pages",
+      "target": "Нажимайте на загнутые уголки, чтобы листать страницы"
+    },
+    {
+      "source": "\npeggy's cove, New simcoe\n",
+      "target": "\nбухта Пегги, Нью-Симко\n"
+    },
+    {
+      "source": "To ship today, the parcel's CITY must be on the daily shipping route",
+      "target": "Чтобы отправить посылку сегодня, убедитесь, что маршрут проходит через нужный ГОРОД"
+    },
+    {
+      "source": "<- access storage",
+      "target": "<- открыть хранилище"
+    },
+    {
+      "source": "ERROR: Null reference exception\n\nWhoops! You've stumbled upon an elusive bug, congrats? If you're seeing this message, help us resolve this issue by submitting a bug-report to our discord! We'd love a copy of your save file :3 \n\nIf this is a new save file, deleting it and starting a new one can fix the problem.\n\n- jkyd & suvius",
+      "target": "ОШИБКА: обращение к пустой ссылке\n\nУпс! Вы наткнулись на редкую ошибку. Поздравляем? Если видите это сообщение, сообщите о проблеме в нашем Discord. Нам очень пригодится файл вашего сохранения. :3\n\nЕсли ошибка возникла в новом сохранении, попробуйте удалить его и начать игру заново.\n\n- jkyd и suvius"
+    },
+    {
+      "source": "Call up next customer",
+      "target": "Вызвать следующего клиента"
+    },
+    {
+      "source": "TESTING 1 2 3",
+      "target": "ПРОВЕРКА: 1 2 3"
+    },
+    {
+      "source": "shack outbuilding",
+      "target": "хозяйственная постройка"
+    },
+    {
+      "source": "<B>**** note: </b>\nPress [r] or right-click to rotate held item",
+      "target": "<B>**** примечание: </b>\nНажмите [r] или ПКМ, чтобы повернуть предмет в руках"
+    },
+    {
+      "source": "\n\ndesigned & drawn by g. berry\nDate: May 1967\t\t\tscale: 1/8\" = 1'",
+      "target": "\n\nпроектировал и чертил Дж. Берри\nДата: май 1967 г.\t\t\tмасштаб: 1/8 дюйма = 1 фут"
+    },
+    {
+      "source": "Cross-reference parcel's WEIGHT  and REGION to determine required postage cost",
+      "target": "Сверьте ВЕС посылки и РЕГИОН назначения с таблицей тарифов"
+    },
+    {
+      "source": "Saving...",
+      "target": "Сохранение..."
+    },
+    {
+      "source": "extra storage",
+      "target": "дополнительное хранилище"
+    },
+    {
+      "source": "Click here or hit [TAB] to pull down shipping blueprint",
+      "target": "Нажмите здесь или [TAB], чтобы развернуть схему доставки"
+    },
+    {
+      "source": "OFFENDER\t     DISCREPANCY",
+      "target": "ПОСЫЛКА\t     НАРУШЕНИЕ"
+    },
+    {
+      "source": "<b>Why the fine? </b>\n\nclick icon for details",
+      "target": "<b>За что штраф? </b>\n\nНажмите на значок, чтобы узнать подробности"
+    },
+    {
+      "source": "ITEM DESCRIPTION\n",
+      "target": "СТАТЬЯ РАСЧЁТА\n"
+    },
+    {
+      "source": "UNIT COST",
+      "target": "СТАВКА"
+    },
+    {
+      "source": "Parcel Weight:\n\nExpected Postage:\nApplied postage:",
+      "target": "Вес посылки:\n\nТребуемый тариф:\nОплачено марками:"
+    },
+    {
+      "source": "LINE TOTAL",
+      "target": "СУММА"
+    },
+    {
+      "source": "> KAN-POST DISCREPANCY LOG (D1-Y72)",
+      "target": "> ЖУРНАЛ НАРУШЕНИЙ KAN-POST (Д1-72)"
+    },
+    {
+      "source": "KAN-Post Review: DATE",
+      "target": "Проверка KAN-Post: ДАТА"
+    },
+    {
+      "source": "QUANTITY",
+      "target": "КОЛ-ВО"
+    },
+    {
+      "source": "FREE\n$69",
+      "target": "БЕСПЛАТНО\n$69"
+    },
+    {
+      "source": "To the owner of Peggy's Post,\n\nYour outstanding balance of $50.00 on your BH-123-875 account has been paid in full. If you have any future loan needs, you know whom to write.\n\nThank you for your business,\n\n\n- Harland & Sons, EZ Loans Ltd.",
+      "target": "Владельцу «Почты Пегги»!\n\nЗадолженность в размере $50.00 по вашему счёту BH-123-875 полностью погашена. Если вам снова понадобится заём, вы знаете, кому написать.\n\nБлагодарим за сотрудничество!\n\n\n- Harland & Sons, EZ Loans Ltd."
+    },
+    {
+      "source": "Previous owner of Peggy's Post,\n\nYour outstanding balance of $50.00\non your BH-123-875 account, is considered paid in full. While we're saddened to relinquish you of your property, you will be pleased to hear that the lighthouse is scheduled to become the new head office of EZ Loans Ltd. If you have any future loan needs, feel free to stop by!\n\n- Harland & Sons, EZ Loans Ltd.",
+      "target": "Бывшему владельцу «Почты Пегги»!\n\nЗадолженность в размере $50.00\nпо вашему счёту BH-123-875 считается полностью погашенной. Нам жаль лишать вас имущества, но вас наверняка порадует новость: маяк станет новой штаб-квартирой EZ Loans Ltd. Если вам снова понадобится заём, заходите!\n\n- Harland & Sons, EZ Loans Ltd."
+    },
+    {
+      "source": "Ex-Postmaster\nThe Sea Barrel Inn\nPeggy's Cove,\nNew Simcoe",
+      "target": "Бывшему начальнику почты\nГостиница «Морская бочка»\nБухта Пегги,\nНью-Симко"
+    },
+    {
+      "source": "MUSIC",
+      "target": "МУЗЫКА"
+    },
+    {
+      "source": "Music",
+      "target": "Музыка"
+    },
+    {
+      "source": "AMBIANCE",
+      "target": "АТМОСФЕРА"
+    },
+    {
+      "source": "Ambiance",
+      "target": "Атмосфера"
+    },
+    {
+      "source": "SFX",
+      "target": "ЗВУК"
+    },
+    {
+      "source": "Music Volume",
+      "target": "Громкость музыки"
+    },
+    {
+      "source": "Ambiance Volume",
+      "target": "Громкость фоновых звуков"
+    },
+    {
+      "source": "SFX Volume",
+      "target": "Громкость звуковых эффектов"
+    },
+    {
+      "source": "LABEL ZOOM",
+      "target": "МАСШТАБ НАКЛЕЙКИ"
+    },
+    {
+      "source": "BOOSTER PACK ONE-CLICK-OPEN",
+      "target": "ОТКРЫВАТЬ НАБОРЫ ОДНИМ НАЖАТИЕМ"
+    },
+    {
+      "source": "WINDOWED MODE",
+      "target": "ОКОННЫЙ РЕЖИМ"
+    },
+    {
+      "source": "JOIN OUR DISCORD!",
+      "target": "НАШ DISCORD"
+    },
+    {
+      "source": "CHAT",
+      "target": "ОБЩЕНИЕ"
+    },
+    {
+      "source": "REPORT BUGS",
+      "target": "ОШИБКИ"
+    },
+    {
+      "source": "SNEAK PEEKS",
+      "target": "АНОНСЫ"
+    },
+    {
+      "source": "PLAYTEST UPCOMING BUILDS PRE-RELEASE",
+      "target": "ТЕСТИРОВАНИЕ НОВЫХ ВЕРСИЙ"
+    },
+    {
+      "source": "SUPPORT DEVELOPMENT ON PATREON",
+      "target": "ПОДДЕРЖАТЬ ПРОЕКТ"
+    },
+    {
+      "source": "SIDE EFFECTS MAY INCLUDE",
+      "target": "ВОЗМОЖНЫЕ ПОБОЧНЫЕ ЭФФЕКТЫ"
+    },
+    {
+      "source": "MALIAN OCEAN SHIPPING ROUTES -- SUMMER '72",
+      "target": "МОРСКИЕ МАРШРУТЫ МАЛИАНСКОГО ОКЕАНА. ЛЕТО 72-ГО"
+    },
+    {
+      "source": "Peggy's Post, 1915",
+      "target": "«Почта Пегги», 1915 год"
+    },
+    {
+      "source": "Stamp\nPack",
+      "target": "Набор\nмарок"
+    },
+    {
+      "source": "Starter\nPack",
+      "target": "Стартовый\nнабор"
+    },
+    {
+      "source": "Packages sent:\nOverpaid:\nUnderpaid:",
+      "target": "Отправлено посылок:\nПереплата:\nНедоплата:"
+    },
+    {
+      "source": "TOTAL SAVINGS: $12",
+      "target": "ИТОГО НА СЧЕТУ: $12"
+    },
+    {
+      "source": "CONSTELLATIONS",
+      "target": "СОЗВЕЗДИЯ"
+    },
+    {
+      "source": "\nI found the biggest stick\n\n",
+      "target": "\nЯ нашёл самую большую палку!\n\n"
+    },
+    {
+      "source": "Hi Dad!\nWe made it to Peggy's, you'd love the seafood!\nLove, Kate",
+      "target": "Привет, папа!\nМы добрались до бухты Пегги. Тебе бы здесь понравились морепродукты!\nС любовью, Кейт"
+    },
+    {
+      "source": "\nJane,\nThe crashing waves remind me of you... -R.",
+      "target": "\nДжейн,\nПрибой напоминает мне о тебе... Р."
+    },
+    {
+      "source": "RETURN PACKAGE",
+      "target": "ВЕРНУТЬ ПОСЫЛКУ"
+    },
+    {
+      "source": "*calculated per \"square\" rather than per parcel",
+      "target": "*рассчитывается за каждую клетку, а не за посылку"
+    },
+    {
+      "source": "Any remaining unshipped packages will be fined $3.00 per package at the end of the day tomorrow! (you have 3)",
+      "target": "Завтра в конце дня за каждую неотправленную посылку начислят штраф $3.00! (осталось посылок: 3)"
+    },
+    {
+      "source": "Pay Outstanding Loan ($25)",
+      "target": "Погасить задолженность ($25)"
+    },
+    {
+      "source": "FISH & CRITTERS",
+      "target": "РЫБЫ И ЖИВНОСТЬ"
+    },
+    {
+      "source": "Stamp Quest",
+      "target": "Охота за марками"
+    },
+    {
+      "source": "POSTAGE",
+      "target": "ПОЧТОВЫЕ МАРКИ"
+    },
+    {
+      "source": "POSTAGE SORTER",
+      "target": "СОРТИРОВЩИК МАРОК"
+    },
+    {
+      "source": "Sort by Denomination",
+      "target": "Сортировка по номиналу"
+    },
+    {
+      "source": "DESK",
+      "target": "СТОЛ"
+    },
+    {
+      "source": "BOOK",
+      "target": "КНИГА"
+    },
+    {
+      "source": "Submit",
+      "target": "Подтвердить"
+    },
+    {
+      "source": "Cancel",
+      "target": "Отмена"
+    },
+    {
+      "source": "NO",
+      "target": "НЕТ"
+    },
+    {
+      "source": "Options",
+      "target": "Настройки"
+    },
+    {
+      "source": "Pause",
+      "target": "Пауза"
+    },
+    {
+      "source": "End Day",
+      "target": "Завершить день"
+    },
+    {
+      "source": "NEXT DAY",
+      "target": "СЛЕДУЮЩИЙ ДЕНЬ"
+    },
+    {
+      "source": "SAVE FILE",
+      "target": "СОХРАНЕНИЕ"
+    },
+    {
+      "source": "SAVE",
+      "target": "СОХРАНИТЬ"
+    },
+    {
+      "source": "Jan",
+      "target": "ЯНВ"
+    },
+    {
+      "source": "Feb",
+      "target": "ФЕВ"
+    },
+    {
+      "source": "Mar",
+      "target": "МАР"
+    },
+    {
+      "source": "Apr",
+      "target": "АПР"
+    },
+    {
+      "source": "May",
+      "target": "МАЙ"
+    },
+    {
+      "source": "Jun",
+      "target": "ИЮН"
+    },
+    {
+      "source": "Jul",
+      "target": "ИЮЛ"
+    },
+    {
+      "source": "Aug",
+      "target": "АВГ"
+    },
+    {
+      "source": "Sep",
+      "target": "СЕН"
+    },
+    {
+      "source": "Oct",
+      "target": "ОКТ"
+    },
+    {
+      "source": "Nov",
+      "target": "НОЯ"
+    },
+    {
+      "source": "Dec",
+      "target": "ДЕК"
+    },
+    {
+      "source": "JAN",
+      "target": "ЯНВ"
+    },
+    {
+      "source": "FEB",
+      "target": "ФЕВ"
+    },
+    {
+      "source": "MAR",
+      "target": "МАР"
+    },
+    {
+      "source": "APR",
+      "target": "АПР"
+    },
+    {
+      "source": "MAY",
+      "target": "МАЙ"
+    },
+    {
+      "source": "JUN",
+      "target": "ИЮН"
+    },
+    {
+      "source": "JUL",
+      "target": "ИЮЛ"
+    },
+    {
+      "source": "SEP",
+      "target": "СЕН"
+    },
+    {
+      "source": "OCT",
+      "target": "ОКТ"
+    },
+    {
+      "source": "NOV",
+      "target": "НОЯ"
+    },
+    {
+      "source": "DEC",
+      "target": "ДЕК"
+    },
+    {
+      "source": "START",
+      "target": "ИГРАТЬ"
+    },
+    {
+      "source": "SETTINGS",
+      "target": "ОПЦИИ"
+    },
+    {
+      "source": "QUIT",
+      "target": "ВЫХОД"
+    },
+    {
+      "source": "\nIf you're seeing this message, help us resolve this issue by submitting a bug-report to our discord! We'd love a screenshot of this popup, and a copy of your save file :3\n- jkyd & suvius\n\nERROR: {0}: {1}\n{2}",
+      "target": "\nЕсли вы видите это сообщение, сообщите нам об ошибке в Discord. Приложите снимок экрана с этим окном и копию файла сохранения :3\n- jkyd и suvius\n\nОШИБКА: {0}: {1}\n{2}",
+      "mode": "template"
+    },
+    {
+      "source": "7Day",
+      "target": "7 дней"
+    },
+    {
+      "source": "Jesse Cross",
+      "target": "Джесси Кросс"
+    },
+    {
+      "source": "Unit 2269 Box 0358",
+      "target": "Корп. 2269, ящ. 0358"
+    },
+    {
+      "source": "Glenda Morris",
+      "target": "Гленда Моррис"
+    },
+    {
+      "source": "67 Keith Way",
+      "target": "пр-д Кит, 67"
+    },
+    {
+      "source": "Alicia Lawrence",
+      "target": "Алисия Лоуренс"
+    },
+    {
+      "source": "331 Beck Summit",
+      "target": "Бек-Саммит, 331"
+    },
+    {
+      "source": "Lynn Hawkins",
+      "target": "Линн Хокинс"
+    },
+    {
+      "source": "095 Valerie Rd",
+      "target": "дор. Валери, 095"
+    },
+    {
+      "source": "Steven Lawrence",
+      "target": "Стивен Лоуренс"
+    },
+    {
+      "source": "412 Morris Plaza",
+      "target": "пл. Моррис, 412"
+    },
+    {
+      "source": "Mrs. Tiffany Holden",
+      "target": "Г-жа Тиффани Холден"
+    },
+    {
+      "source": "764 Daniels Ways",
+      "target": "пр-д Дэниелс, 764"
+    },
+    {
+      "source": "Dave Carpenter",
+      "target": "Дейв Карпентер"
+    },
+    {
+      "source": "34 E. Lorraine Dr",
+      "target": "Вост. пр-д Лоррейн, 34"
+    },
+    {
+      "source": "Carl Davis",
+      "target": "Карл Дэвис"
+    },
+    {
+      "source": "41 Rosario Rd",
+      "target": "дор. Росарио, 41"
+    },
+    {
+      "source": "Destiny Hernandez",
+      "target": "Дестини Эрнандес"
+    },
+    {
+      "source": "Unit 8182 Box 0624",
+      "target": "Корп. 8182, ящ. 0624"
+    },
+    {
+      "source": "Kat Vaughan",
+      "target": "Кэт Вон"
+    },
+    {
+      "source": "6 James Corner",
+      "target": "Джеймс-Корнер, 6"
+    },
+    {
+      "source": "Dr. Tami Arnold",
+      "target": "Д-р Тэми Арнольд"
+    },
+    {
+      "source": "444 Paige Estate",
+      "target": "Пейдж-Эстейт, 444"
+    },
+    {
+      "source": "Terry Baker MD",
+      "target": "Терри Бейкер, д-р"
+    },
+    {
+      "source": "119 Connie Courts",
+      "target": "Конни-Кортс, 119"
+    },
+    {
+      "source": "Cindy Hunt",
+      "target": "Синди Хант"
+    },
+    {
+      "source": "03246 Erica Falls",
+      "target": "Эрика-Фолс, 03246"
+    },
+    {
+      "source": "Miss. C. Burns",
+      "target": "Мисс К. Бёрнс"
+    },
+    {
+      "source": "21 Higgins Ave",
+      "target": "просп. Хиггинс, 21"
+    },
+    {
+      "source": "Mr. Nathan Miller",
+      "target": "Г-н Нейтан Миллер"
+    },
+    {
+      "source": "Daniel Manor # 637",
+      "target": "Дэниел-Мэнор, № 637"
+    },
+    {
+      "source": "Oskar Szajner",
+      "target": "Оскар Шайнер"
+    },
+    {
+      "source": "Urowice Embassy",
+      "target": "Посольство Уровице"
+    },
+    {
+      "source": "Kyle Peterson",
+      "target": "Кайл Питерсон"
+    },
+    {
+      "source": "Unit 4158 Box 0732",
+      "target": "Корп. 4158, ящ. 0732"
+    },
+    {
+      "source": "Maria Gonzalez",
+      "target": "Мария Гонсалес"
+    },
+    {
+      "source": "83 Harper Way",
+      "target": "пр-д Харпер, 83"
+    },
+    {
+      "source": "Brad Thompson",
+      "target": "Брэд Томпсон"
+    },
+    {
+      "source": "529 Stone Summit",
+      "target": "Стоун-Саммит, 529"
+    },
+    {
+      "source": "Dr. Amy Russell",
+      "target": "Д-р Эми Расселл"
+    },
+    {
+      "source": "18 Mitchell Rd",
+      "target": "дор. Митчелл, 18"
+    },
+    {
+      "source": "Jason Rivera",
+      "target": "Джейсон Ривера"
+    },
+    {
+      "source": "Unit 6304 Box 1829",
+      "target": "Корп. 6304, ящ. 1829"
+    },
+    {
+      "source": "Mrs. Linda Foster",
+      "target": "Г-жа Линда Фостер"
+    },
+    {
+      "source": "901 Barnes Plaza",
+      "target": "пл. Барнс, 901"
+    },
+    {
+      "source": "Greg Mitchell",
+      "target": "Грег Митчелл"
+    },
+    {
+      "source": "47 S. Morgan Dr",
+      "target": "Юж. пр-д Морган, 47"
+    },
+    {
+      "source": "Sandra Moore",
+      "target": "Сандра Мур"
+    },
+    {
+      "source": "62 Russell Rd",
+      "target": "дор. Расселл, 62"
+    },
+    {
+      "source": "Derek Williams",
+      "target": "Дерек Уильямс"
+    },
+    {
+      "source": "Unit 2917 Box 0543",
+      "target": "Корп. 2917, ящ. 0543"
+    },
+    {
+      "source": "Miss. J. Parker",
+      "target": "Мисс Дж. Паркер"
+    },
+    {
+      "source": "9 Cooper Corner",
+      "target": "Купер-Корнер, 9"
+    },
+    {
+      "source": "Christine Hayes MD",
+      "target": "Кристин Хейс, д-р"
+    },
+    {
+      "source": "556 Davis Estate",
+      "target": "Дэвис-Эстейт, 556"
+    },
+    {
+      "source": "Paul Anderson",
+      "target": "Пол Андерсон"
+    },
+    {
+      "source": "287 Nicole Courts",
+      "target": "Николь-Кортс, 287"
+    },
+    {
+      "source": "Melissa Turner",
+      "target": "Мелисса Тёрнер"
+    },
+    {
+      "source": "04182 Karen Falls",
+      "target": "Карен-Фолс, 04182"
+    },
+    {
+      "source": "Mr. R. Collins",
+      "target": "Г-н Р. Коллинз"
+    },
+    {
+      "source": "33 Powell Ave",
+      "target": "просп. Пауэлл, 33"
+    },
+    {
+      "source": "Tracy Bennett",
+      "target": "Трейси Беннетт"
+    },
+    {
+      "source": "Gibson Manor # 824",
+      "target": "Гибсон-Мэнор, № 824"
+    },
+    {
+      "source": "Stefan Novak",
+      "target": "Стефан Новак"
+    },
+    {
+      "source": "Krakova Embassy",
+      "target": "Посольство Кракова"
+    },
+    {
+      "source": "Angela Scott",
+      "target": "Анджела Скотт"
+    },
+    {
+      "source": "15 Hughes Ave",
+      "target": "просп. Хьюз, 15"
+    },
+    {
+      "source": "Frank Rodriguez",
+      "target": "Фрэнк Родригес"
+    },
+    {
+      "source": "Unit 8476 Box 2051",
+      "target": "Корп. 8476, ящ. 2051"
+    },
+    {
+      "source": "Karen Martinez",
+      "target": "Карен Мартинес"
+    },
+    {
+      "source": "71 W. Diana Ln",
+      "target": "Зап. пер. Диана, 71"
+    },
+    {
+      "source": "Victor Chen",
+      "target": "Виктор Чен"
+    },
+    {
+      "source": "209 Bailey Ridge",
+      "target": "Бейли-Ридж, 209"
+    },
+    {
+      "source": "pan Robert Smolorz",
+      "target": "Г-н Роберт Смолорж"
+    },
+    {
+      "source": "Uniwersytet ABC",
+      "target": "Университет ABC"
+    },
+    {
+      "source": "Monika Stawczyk",
+      "target": "Моника Ставчик"
+    },
+    {
+      "source": "Zielony Dwor",
+      "target": "Зелёная усадьба"
+    },
+    {
+      "source": "Julita Adamiuk",
+      "target": "Юлита Адамюк"
+    },
+    {
+      "source": "ul. Zielona 089",
+      "target": "ул. Зелёна, 089"
+    },
+    {
+      "source": "Angelika Frymus",
+      "target": "Ангелика Фрымус"
+    },
+    {
+      "source": "pl. Jesionowa 29",
+      "target": "пл. Есёнова, 29"
+    },
+    {
+      "source": "Krystian Makaruk",
+      "target": "Кристиан Макарук"
+    },
+    {
+      "source": "ul. Sopanica 64",
+      "target": "ул. Сопаница, 64"
+    },
+    {
+      "source": "Norbert Denkiewicz",
+      "target": "Норберт Денкевич"
+    },
+    {
+      "source": "pl. Lelewela 36",
+      "target": "пл. Лелевеля, 36"
+    },
+    {
+      "source": "Sandra Pogorzelec",
+      "target": "Сандра Погожелец"
+    },
+    {
+      "source": "ul. Otowicz 549",
+      "target": "ул. Отовича, 549"
+    },
+    {
+      "source": "Marika Kozica",
+      "target": "Марика Козица"
+    },
+    {
+      "source": "aleja Kalinowa 748",
+      "target": "ал. Калинова, 748"
+    },
+    {
+      "source": "Ada Bugno",
+      "target": "Ада Бугно"
+    },
+    {
+      "source": "pl. Sochaczen 87",
+      "target": "пл. Сохачен, 87"
+    },
+    {
+      "source": "B. Ptasiek",
+      "target": "Б. Птасек"
+    },
+    {
+      "source": "ul. Sokol 42",
+      "target": "ул. Сокол, 42"
+    },
+    {
+      "source": "B. Budov",
+      "target": "Б. Будов"
+    },
+    {
+      "source": "ul. Wiel 12",
+      "target": "ул. Вель, 12"
+    },
+    {
+      "source": "Tomasz Kowalski",
+      "target": "Томаш Ковальский"
+    },
+    {
+      "source": "ul. Lipowa 156",
+      "target": "ул. Липова, 156"
+    },
+    {
+      "source": "pani Anna Nowak",
+      "target": "Г-жа Анна Новак"
+    },
+    {
+      "source": "pl. Klonowa 43",
+      "target": "пл. Клонова, 43"
+    },
+    {
+      "source": "Piotr Wisniewski",
+      "target": "Пётр Вишневский"
+    },
+    {
+      "source": "aleja Brzozowa 291",
+      "target": "ал. Бжозова, 291"
+    },
+    {
+      "source": "Katarzyna Wojcik",
+      "target": "Катажина Вуйчик"
+    },
+    {
+      "source": "ul. Dabrowka 78",
+      "target": "ул. Домбровка, 78"
+    },
+    {
+      "source": "Marcin Kaminski",
+      "target": "Марчин Каминский"
+    },
+    {
+      "source": "pl. Modrzew 15",
+      "target": "пл. Моджев, 15"
+    },
+    {
+      "source": "Magda Lewandowska",
+      "target": "Магда Левандовская"
+    },
+    {
+      "source": "ul. Akacjowa 523",
+      "target": "ул. Акацёва, 523"
+    },
+    {
+      "source": "Jakub Zielinski",
+      "target": "Якуб Зелиньский"
+    },
+    {
+      "source": "Biblioteka Jaszke",
+      "target": "Библиотека Яшке"
+    },
+    {
+      "source": "pani A. Szymanska",
+      "target": "Г-жа А. Шиманьская"
+    },
+    {
+      "source": "ul. Jodlowa 84",
+      "target": "ул. Ёдлова, 84"
+    },
+    {
+      "source": "Lukasz Wozniak",
+      "target": "Лукаш Возняк"
+    },
+    {
+      "source": "pl. Cieszynska 67",
+      "target": "пл. Цешиньска, 67"
+    },
+    {
+      "source": "pani Ewa Dabrowski",
+      "target": "Г-жа Эва Домбровски"
+    },
+    {
+      "source": "aleja Wiazowa 402",
+      "target": "ал. Вёнзова, 402"
+    },
+    {
+      "source": "pan M. Kozlowski",
+      "target": "Г-н М. Козловский"
+    },
+    {
+      "source": "ul. Tarnow 91",
+      "target": "ул. Тарнув, 91"
+    },
+    {
+      "source": "Barbara Jankowska",
+      "target": "Барбара Янковская"
+    },
+    {
+      "source": "pl. Leszczynowa 38",
+      "target": "пл. Лещинова, 38"
+    },
+    {
+      "source": "Pawel Mazur",
+      "target": "Павел Мазур"
+    },
+    {
+      "source": "ul. Krakowa 247",
+      "target": "ул. Кракова, 247"
+    },
+    {
+      "source": "Marta Krawczyk",
+      "target": "Марта Кравчик"
+    },
+    {
+      "source": "Bialy Zamek",
+      "target": "Белый замок"
+    },
+    {
+      "source": "dr K. Wojtas",
+      "target": "Д-р К. Войтас"
+    },
+    {
+      "source": "ul. Klon 27",
+      "target": "ул. Клон, 27"
+    },
+    {
+      "source": "pani A. Piotrowska",
+      "target": "Г-жа А. Пиотровская"
+    },
+    {
+      "source": "pl. Radomska 52",
+      "target": "пл. Радомска, 52"
+    },
+    {
+      "source": "Damian Grabowski",
+      "target": "Дамиан Грабовский"
+    },
+    {
+      "source": "ul. Szpak 119",
+      "target": "ул. Шпак, 119"
+    },
+    {
+      "source": "Joanna Nowakowska",
+      "target": "Йоанна Новаковская"
+    },
+    {
+      "source": "aleja Cedynska 634",
+      "target": "ал. Цедыньска, 634"
+    },
+    {
+      "source": "J. Sikora",
+      "target": "Й. Сикора"
+    },
+    {
+      "source": "ul. Orzel 58",
+      "target": "ул. Ожел, 58"
+    },
+    {
+      "source": "dr Karol Zajac",
+      "target": "Д-р Кароль Заяц"
+    },
+    {
+      "source": "pl. Lublin 74",
+      "target": "пл. Люблин, 74"
+    },
+    {
+      "source": "Ms. Jemma Reynell",
+      "target": "Г-жа Джемма Рейнелл"
+    },
+    {
+      "source": "40 White St",
+      "target": "ул. Уайт, 40"
+    },
+    {
+      "source": "Constance Cross",
+      "target": "Констанс Кросс"
+    },
+    {
+      "source": "43 Counihan St",
+      "target": "ул. Кунихан, 43"
+    },
+    {
+      "source": "Mr. Ronan Canny",
+      "target": "Г-н Ронан Кэнни"
+    },
+    {
+      "source": "16 Flannagan Dr",
+      "target": "пр-д Фланнаган, 16"
+    },
+    {
+      "source": "Shane Caplis",
+      "target": "Шейн Кэплис"
+    },
+    {
+      "source": "25 Ridge St",
+      "target": "ул. Ридж, 25"
+    },
+    {
+      "source": "Eamon O'Neill",
+      "target": "Эймон О'Нил"
+    },
+    {
+      "source": "06 McKelvey St",
+      "target": "ул. Маккелви, 06"
+    },
+    {
+      "source": "Mr. Shaun Markham",
+      "target": "Г-н Шон Маркем"
+    },
+    {
+      "source": "53 Gillis St",
+      "target": "ул. Гиллис, 53"
+    },
+    {
+      "source": "Evan Feeney",
+      "target": "Эван Фини"
+    },
+    {
+      "source": "60 O'Brown St",
+      "target": "ул. О'Браун, 60"
+    },
+    {
+      "source": "Collette Myers",
+      "target": "Колетт Майерс"
+    },
+    {
+      "source": "49 Leland St",
+      "target": "ул. Лиланд, 49"
+    },
+    {
+      "source": "Cathal Rails",
+      "target": "Кахал Рейлс"
+    },
+    {
+      "source": "50 O'Malley Cr",
+      "target": "ул. О'Мэлли, 50"
+    },
+    {
+      "source": "Leo Hargadon",
+      "target": "Лео Харгадон"
+    },
+    {
+      "source": "04 McGeown St",
+      "target": "ул. Макгеон, 04"
+    },
+    {
+      "source": "Lewis Milroy",
+      "target": "Льюис Милрой"
+    },
+    {
+      "source": "94 Noone St",
+      "target": "ул. Нун, 94"
+    },
+    {
+      "source": "Tessa Quinny",
+      "target": "Тесса Квинни"
+    },
+    {
+      "source": "19 Lande St",
+      "target": "ул. Лэнде, 19"
+    },
+    {
+      "source": "Abigail Diggin",
+      "target": "Эбигейл Диггин"
+    },
+    {
+      "source": "48 Keightley St",
+      "target": "ул. Кейтли, 48"
+    },
+    {
+      "source": "Edel Ville",
+      "target": "Эдел Вилле"
+    },
+    {
+      "source": "14 McDonagh St",
+      "target": "ул. Макдона, 14"
+    },
+    {
+      "source": "Ms. Tiegan Daiken",
+      "target": "Г-жа Тиган Дейкен"
+    },
+    {
+      "source": "85 Perry St",
+      "target": "ул. Перри, 85"
+    },
+    {
+      "source": "Caplis University",
+      "target": "Университет Кэплиса"
+    },
+    {
+      "source": "Mr. Cian Murphy",
+      "target": "Г-н Киан Мёрфи"
+    },
+    {
+      "source": "72 Byrne St",
+      "target": "ул. Бёрн, 72"
+    },
+    {
+      "source": "Niamh O'Brien",
+      "target": "Нив О'Брайен"
+    },
+    {
+      "source": "38 Doherty St",
+      "target": "ул. Доэрти, 38"
+    },
+    {
+      "source": "Dr. Padraig Kelly",
+      "target": "Д-р Падрайг Келли"
+    },
+    {
+      "source": "21 Higgins Dr",
+      "target": "пр-д Хиггинс, 21"
+    },
+    {
+      "source": "Sinead Walsh",
+      "target": "Шинейд Уолш"
+    },
+    {
+      "source": "67 Quinn St",
+      "target": "ул. Квинн, 67"
+    },
+    {
+      "source": "Mr. Declan Boyle",
+      "target": "Г-н Деклан Бойл"
+    },
+    {
+      "source": "83 Carroll St",
+      "target": "ул. Кэрролл, 83"
+    },
+    {
+      "source": "Aoife McCarthy",
+      "target": "Ифа Маккарти"
+    },
+    {
+      "source": "29 O'Shea St",
+      "target": "ул. О'Ши, 29"
+    },
+    {
+      "source": "Brendan Dunne",
+      "target": "Брендан Данн"
+    },
+    {
+      "source": "15 Maguire Cr",
+      "target": "ул. Магуайр, 15"
+    },
+    {
+      "source": "Ms. R. Gallagher",
+      "target": "Г-жа Р. Галлахер"
+    },
+    {
+      "source": "54 Keane St",
+      "target": "ул. Кин, 54"
+    },
+    {
+      "source": "Liam O'Connor",
+      "target": "Лиам О'Коннор"
+    },
+    {
+      "source": "91 Molloy St",
+      "target": "ул. Моллой, 91"
+    },
+    {
+      "source": "Dr. Siobhan Ryan",
+      "target": "Д-р Шивон Райан"
+    },
+    {
+      "source": "07 McGrath St",
+      "target": "ул. Макграт, 07"
+    },
+    {
+      "source": "Oisin Brennan",
+      "target": "Ошин Бреннан"
+    },
+    {
+      "source": "46 Healy St",
+      "target": "ул. Хили, 46"
+    },
+    {
+      "source": "Ms. Ciara Doyle",
+      "target": "Г-жа Кира Дойл"
+    },
+    {
+      "source": "82 O'Donnell St",
+      "target": "ул. О'Доннелл, 82"
+    },
+    {
+      "source": "Conor Lynch",
+      "target": "Конор Линч"
+    },
+    {
+      "source": "33 McBride Dr",
+      "target": "пр-д Макбрайд, 33"
+    },
+    {
+      "source": "Fiona O'Reilly",
+      "target": "Фиона О'Райли"
+    },
+    {
+      "source": "58 Nolan St",
+      "target": "ул. Нолан, 58"
+    },
+    {
+      "source": "Mr. Seamus Farrell",
+      "target": "Г-н Шеймус Фаррелл"
+    },
+    {
+      "source": "12 Kavanagh St",
+      "target": "ул. Кавана, 12"
+    },
+    {
+      "source": "Maire Kennedy",
+      "target": "Майре Кеннеди"
+    },
+    {
+      "source": "76 Flynn St",
+      "target": "ул. Флинн, 76"
+    },
+    {
+      "source": "Tadhg Connolly",
+      "target": "Тайг Коннолли"
+    },
+    {
+      "source": "41 McKenna St",
+      "target": "ул. Маккенна, 41"
+    },
+    {
+      "source": "Grainne Murray",
+      "target": "Гранья Мюррей"
+    },
+    {
+      "source": "O'Hara College",
+      "target": "Колледж О'Хара"
+    },
+    {
+      "source": "Patrick Dunphy",
+      "target": "Патрик Данфи"
+    },
+    {
+      "source": "63 Cullen St",
+      "target": "ул. Каллен, 63"
+    },
+    {
+      "source": "Ms. Orla Whelan",
+      "target": "Г-жа Орла Уилан"
+    },
+    {
+      "source": "28 Tully St",
+      "target": "ул. Талли, 28"
+    },
+    {
+      "source": "Emilie Dubois",
+      "target": "Эмили Дюбуа"
+    },
+    {
+      "source": "369 rue Anne",
+      "target": "ул. Анн, 369"
+    },
+    {
+      "source": "Jonathan Leblanc",
+      "target": "Жонатан Леблан"
+    },
+    {
+      "source": "27 rue Jeanne",
+      "target": "ул. Жанны, 27"
+    },
+    {
+      "source": "Nathalie Blais",
+      "target": "Натали Бле"
+    },
+    {
+      "source": "362 rue Jean",
+      "target": "ул. Жан, 362"
+    },
+    {
+      "source": "Sophie Cloutier",
+      "target": "Софи Клутье"
+    },
+    {
+      "source": "14 rang Bernard",
+      "target": "дор. Бернар, 14"
+    },
+    {
+      "source": "Xavier Guille",
+      "target": "Ксавье Гийе"
+    },
+    {
+      "source": "2 ave Lafontaine",
+      "target": "просп. Лафонтен, 2"
+    },
+    {
+      "source": "Michel Jacques",
+      "target": "Мишель Жак"
+    },
+    {
+      "source": "346 rue Thomas",
+      "target": "ул. Тома, 346"
+    },
+    {
+      "source": "Maude Michaud",
+      "target": "Мод Мишо"
+    },
+    {
+      "source": "40 chemin Leduc",
+      "target": "дор. Ледюк, 40"
+    },
+    {
+      "source": "Colette-Lucy Veil",
+      "target": "Колетт-Люси Вейль"
+    },
+    {
+      "source": "90 rang Proulx",
+      "target": "дор. Пру, 90"
+    },
+    {
+      "source": "Zoe Poirier",
+      "target": "Зоэ Пуарье"
+    },
+    {
+      "source": "61 rue Jacques",
+      "target": "ул. Жак, 61"
+    },
+    {
+      "source": "Sylvie Bouchard",
+      "target": "Сильви Бушар"
+    },
+    {
+      "source": "426 rang Larocque",
+      "target": "дор. Ларок, 426"
+    },
+    {
+      "source": "Margaret Pelletier",
+      "target": "Маргарет Пеллетье"
+    },
+    {
+      "source": "99 rang Ferland",
+      "target": "дор. Ферлан, 99"
+    },
+    {
+      "source": "Victor Bernard",
+      "target": "Виктор Бернар"
+    },
+    {
+      "source": "23 rue Paradis",
+      "target": "ул. Паради, 23"
+    },
+    {
+      "source": "M. Pierre Gagnon",
+      "target": "Г-н Пьер Ганьон"
+    },
+    {
+      "source": "185 rue Marie",
+      "target": "ул. Мари, 185"
+    },
+    {
+      "source": "Isabelle Roy",
+      "target": "Изабель Руа"
+    },
+    {
+      "source": "52 ave Bergeron",
+      "target": "просп. Бержерон, 52"
+    },
+    {
+      "source": "Dr. Marc Tremblay",
+      "target": "Д-р Марк Трамбле"
+    },
+    {
+      "source": "274 rue Paul",
+      "target": "ул. Поль, 274"
+    },
+    {
+      "source": "Mme Celine Cote",
+      "target": "Г-жа Селин Коте"
+    },
+    {
+      "source": "18 rang Dupuis",
+      "target": "дор. Дюпюи, 18"
+    },
+    {
+      "source": "Andre Fortin",
+      "target": "Андре Фортен"
+    },
+    {
+      "source": "7 chemin Nadeau",
+      "target": "дор. Надо, 7"
+    },
+    {
+      "source": "Julie Levesque",
+      "target": "Жюли Левек"
+    },
+    {
+      "source": "391 rue Denis",
+      "target": "ул. Дени, 391"
+    },
+    {
+      "source": "M. Luc Morin",
+      "target": "Г-н Люк Морен"
+    },
+    {
+      "source": "45 rang Beaumont",
+      "target": "дор. Бомон, 45"
+    },
+    {
+      "source": "Veronique Gaudette",
+      "target": "Вероник Годетт"
+    },
+    {
+      "source": "68 rue Claude",
+      "target": "ул. Клод, 68"
+    },
+    {
+      "source": "Dr. F. Lessard",
+      "target": "Д-р Ф. Лессар"
+    },
+    {
+      "source": "153 ave Giroux",
+      "target": "просп. Жиру, 153"
+    },
+    {
+      "source": "Marie-Claude Dufour",
+      "target": "Мари-Клод Дюфур"
+    },
+    {
+      "source": "81 rang Beaulieu",
+      "target": "дор. Больё, 81"
+    },
+    {
+      "source": "Mme Helene Bernier",
+      "target": "Г-жа Элен Бернье"
+    },
+    {
+      "source": "29 rue Langlois",
+      "target": "ул. Ланглуа, 29"
+    },
+    {
+      "source": "Stephane Hebert",
+      "target": "Стефан Эбер"
+    },
+    {
+      "source": "217 chemin Simard",
+      "target": "дор. Симар, 217"
+    },
+    {
+      "source": "Danielle Marchand",
+      "target": "Даниэль Маршан"
+    },
+    {
+      "source": "94 rue Vincent",
+      "target": "ул. Венсан, 94"
+    },
+    {
+      "source": "M. Robert Gauthier",
+      "target": "Г-н Робер Готье"
+    },
+    {
+      "source": "36 rang Tessier",
+      "target": "дор. Тессье, 36"
+    },
+    {
+      "source": "Anne-Marie Savard",
+      "target": "Анн-Мари Савар"
+    },
+    {
+      "source": "420 rue Sylvain",
+      "target": "ул. Сильвен, 420"
+    },
+    {
+      "source": "Pascal Ouellet",
+      "target": "Паскаль Уэлле"
+    },
+    {
+      "source": "15 ave Rousseau",
+      "target": "просп. Руссо, 15"
+    },
+    {
+      "source": "Mme Louise Belanger",
+      "target": "Г-жа Луиз Беланже"
+    },
+    {
+      "source": "72 rang Mercier",
+      "target": "дор. Мерсье, 72"
+    },
+    {
+      "source": "Caroline Gosselin",
+      "target": "Каролин Госслен"
+    },
+    {
+      "source": "Universite Laurier",
+      "target": "Университет Лорье"
+    },
+    {
+      "source": "M. Denis Boucher",
+      "target": "Г-н Дени Буше"
+    },
+    {
+      "source": "58 rue Antoine",
+      "target": "ул. Антуан, 58"
+    },
+    {
+      "source": "Chantal Lavoie",
+      "target": "Шанталь Лавуа"
+    },
+    {
+      "source": "103 rang Carrier",
+      "target": "дор. Каррье, 103"
+    },
+    {
+      "source": "Tiffany Edwards",
+      "target": "Тиффани Эдвардс"
+    },
+    {
+      "source": "964 Corey St",
+      "target": "ул. Кори, 964"
+    },
+    {
+      "source": "John Salazar",
+      "target": "Джон Салазар"
+    },
+    {
+      "source": "50 Krueger Wells",
+      "target": "Крюгер-Уэллс, 50"
+    },
+    {
+      "source": "Chris James",
+      "target": "Крис Джеймс"
+    },
+    {
+      "source": "37 Lynn Brooks",
+      "target": "Линн-Брукс, 37"
+    },
+    {
+      "source": "Sarah Thomas",
+      "target": "Сара Томас"
+    },
+    {
+      "source": "82 Maria Dam",
+      "target": "Мария-Дэм, 82"
+    },
+    {
+      "source": "Ernest Ortiz",
+      "target": "Эрнест Ортис"
+    },
+    {
+      "source": "129 Fern Knolls",
+      "target": "Ферн-Ноллс, 129"
+    },
+    {
+      "source": "Whitney Briggs",
+      "target": "Уитни Бриггс"
+    },
+    {
+      "source": "95 Frazier Trail",
+      "target": "Фрейзер-трейл, 95"
+    },
+    {
+      "source": "Sandra Gonzalez",
+      "target": "Сандра Гонсалес"
+    },
+    {
+      "source": "48 Wilson St",
+      "target": "ул. Уилсон, 48"
+    },
+    {
+      "source": "Thomas Choi",
+      "target": "Томас Чой"
+    },
+    {
+      "source": "22 Anderson Sq",
+      "target": "пл. Андерсон, 22"
+    },
+    {
+      "source": "Anthony Hayes",
+      "target": "Энтони Хейс"
+    },
+    {
+      "source": "906 Boyd Ave",
+      "target": "просп. Бойд, 906"
+    },
+    {
+      "source": "Michelle Price",
+      "target": "Мишель Прайс"
+    },
+    {
+      "source": "748 Graham Rd",
+      "target": "дор. Грэм, 748"
+    },
+    {
+      "source": "Troy Chavez",
+      "target": "Трой Чавес"
+    },
+    {
+      "source": "54 Wagner Ln",
+      "target": "пер. Вагнер, 54"
+    },
+    {
+      "source": "Mia Walters",
+      "target": "Миа Уолтерс"
+    },
+    {
+      "source": "68 Kara St",
+      "target": "ул. Кара, 68"
+    },
+    {
+      "source": "Pablo S",
+      "target": "Пабло С"
+    },
+    {
+      "source": "2 Alberta St",
+      "target": "ул. Альберта, 2"
+    },
+    {
+      "source": "J. Suvius",
+      "target": "Дж. Сувиус"
+    },
+    {
+      "source": "404 Linux Ln",
+      "target": "пер. Линукс, 404"
+    },
+    {
+      "source": "Cpt. J. Kyd",
+      "target": "Кап. Дж. Кид"
+    },
+    {
+      "source": "Vesper's Fury",
+      "target": "«Ярость Веспера»"
+    },
+    {
+      "source": "Rachel Dubois",
+      "target": "Рэйчел Дюбуа"
+    },
+    {
+      "source": "78 Morris Ct",
+      "target": "Моррис-Корт, 78"
+    },
+    {
+      "source": "Kevin Zhang",
+      "target": "Кевин Чжан"
+    },
+    {
+      "source": "412 Park Ave",
+      "target": "просп. Парк, 412"
+    },
+    {
+      "source": "Lisa Campbell",
+      "target": "Лиза Кэмпбелл"
+    },
+    {
+      "source": "59 Green Trail",
+      "target": "Грин-трейл, 59"
+    },
+    {
+      "source": "Dr. Singh",
+      "target": "Д-р Сингх"
+    },
+    {
+      "source": "803 Cole Rd",
+      "target": "дор. Коул, 803"
+    },
+    {
+      "source": "Amy Leblanc",
+      "target": "Эми Леблан"
+    },
+    {
+      "source": "14 Cross Trail",
+      "target": "Кросс-трейл, 14"
+    },
+    {
+      "source": "Paul Chen",
+      "target": "Пол Чен"
+    },
+    {
+      "source": "267 Wellspring Cr",
+      "target": "ул. Уэллспринг, 267"
+    },
+    {
+      "source": "Ms. Julie Roy",
+      "target": "Г-жа Жюли Руа"
+    },
+    {
+      "source": "91 Summit Ln",
+      "target": "пер. Саммит, 91"
+    },
+    {
+      "source": "David Patel",
+      "target": "Дэвид Патель"
+    },
+    {
+      "source": "36 Brooks Rd",
+      "target": "дор. Брукс, 36"
+    },
+    {
+      "source": "Sarah Kim",
+      "target": "Сара Ким"
+    },
+    {
+      "source": "145 Bell Knolls",
+      "target": "Белл-Ноллс, 145"
+    },
+    {
+      "source": "James Wong",
+      "target": "Джеймс Вонг"
+    },
+    {
+      "source": "73 Walsh Way",
+      "target": "пр-д Уолш, 73"
+    },
+    {
+      "source": "Dr. Emily Cote",
+      "target": "Д-р Эмили Коте"
+    },
+    {
+      "source": "522 Gray St",
+      "target": "ул. Грей, 522"
+    },
+    {
+      "source": "Mr. Brian Gagnon",
+      "target": "Г-н Брайан Ганьон"
+    },
+    {
+      "source": "88 Flint St",
+      "target": "ул. Флинт, 88"
+    },
+    {
+      "source": "Nicole Tremblay",
+      "target": "Николь Трамбле"
+    },
+    {
+      "source": "19 Mills Ave",
+      "target": "просп. Миллс, 19"
+    },
+    {
+      "source": "Tyler MacDonald",
+      "target": "Тайлер Макдональд"
+    },
+    {
+      "source": "641 Shaw Rd",
+      "target": "дор. Шоу, 641"
+    },
+    {
+      "source": "Jessica Ryan",
+      "target": "Джессика Райан"
+    },
+    {
+      "source": "207 Reilly Trail",
+      "target": "Рейли-трейл, 207"
+    },
+    {
+      "source": "Matthew Lee",
+      "target": "Мэттью Ли"
+    },
+    {
+      "source": "95 Ward St",
+      "target": "ул. Уорд, 95"
+    },
+    {
+      "source": "Ashley Sharma",
+      "target": "Эшли Шарма"
+    },
+    {
+      "source": "438 Fox Ave",
+      "target": "просп. Фокс, 438"
+    },
+    {
+      "source": "Daniel Kowalski",
+      "target": "Даниэль Ковальский"
+    },
+    {
+      "source": "76 Dean Sq",
+      "target": "пл. Дин, 76"
+    },
+    {
+      "source": "Lauren Bouchard",
+      "target": "Лорен Бушар"
+    },
+    {
+      "source": "104 Lane Rd",
+      "target": "дор. Лейн, 104"
+    },
+    {
+      "source": "Robert Wilson",
+      "target": "Роберт Уилсон"
+    },
+    {
+      "source": "52 Bell Rd",
+      "target": "дор. Белл, 52"
+    },
+    {
+      "source": "R/R-Click",
+      "target": "R/ПКМ"
+    },
+    {
+      "source": "E/R-Click",
+      "target": "E/ПКМ"
+    },
+    {
+      "source": "The Wayward Mariner ({0})",
+      "target": "Непутёвый моряк ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Marketing ({0})",
+      "target": "Реклама ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Mystery Pack ({0})",
+      "target": "Набор-сюрприз ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Starter Pack Lvl2 ({0})",
+      "target": "Стартовый набор II ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Charter Route ({0})",
+      "target": "Дополнительный рейс ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Deluxe Charter ({0})",
+      "target": "Двойной рейс ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Desk Addition ({0})",
+      "target": "Расширение стола ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Auto Stamp Sorter ({0})",
+      "target": "Автосортировщик марок ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Auto Stamp Sorter II ({0})",
+      "target": "Автосортировщик марок II ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Hire a Locksmith ({0})",
+      "target": "Услуги слесаря ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Collector's Pack ({0})",
+      "target": "Коллекционный набор ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Glue \"B\" Gone ({0})",
+      "target": "Удалитель марок ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Starter Pack Lvl3 ({0})",
+      "target": "Стартовый набор III ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Offering to the Sea ({0})",
+      "target": "Дар морю ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Nautical Flags ({0})",
+      "target": "Морские флаги ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Halloween Pack ({0})",
+      "target": "Хеллоуинский набор ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Stamp Quest Pages ({0})",
+      "target": "Страницы альбома ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Winterfest Pack ({0})",
+      "target": "Зимний набор ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "SQC: Winterfest ({0})",
+      "target": "Альбом «Зимний праздник» ({0})",
+      "mode": "template"
+    },
+    {
+      "source": "Destination <size=120%><u><color={0}>{1}</color></u></size> not on <size=120%><u><color={2}>{3}</color></u></size> route.",
+      "target": "Город <size=120%><u><color={0}>{1}</color></u></size> вне маршрута «<size=120%><u><color={2}>{3}</color></u></size>».",
+      "mode": "template"
+    },
+    {
+      "source": "(you have <color={0}>{1}</color>)",
+      "target": "(осталось: <color={0}>{1}</color>)",
+      "mode": "template"
+    },
+    {
+      "source": "Any remaining unshipped packages will be fined {0} per package <color=orange>at the end of the day tomorrow! </color>(you have <color=orange>{1}</color>)\n",
+      "target": "За каждую неотправленную посылку начислят штраф {0} <color=orange>завтра в конце дня! </color>(осталось: <color=orange>{1}</color>)\n",
+      "mode": "template"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- this is a mess!\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается пояснять\n     что-либо ещё. Тут полный бардак!\n"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- this is a mess!\nAny remaining unshipped packages will be fined {0} per package <color=orange>at the end of the day tomorrow! </color>(you have <color=orange>{1}</color>)\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается пояснять\n     что-либо ещё. Тут полный бардак!\nЗа каждую неотправленную посылку начислят штраф {0} <color=orange>завтра в конце дня! </color>(осталось: <color=orange>{1}</color>)\n",
+      "mode": "template"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- they don't pay me enough to break this down!\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается вдаваться\n     в подробности: нам за это мало платят!\n"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- they don't pay me enough to break this down!\nAny remaining unshipped packages will be fined {0} per package <color=orange>at the end of the day tomorrow! </color>(you have <color=orange>{1}</color>)\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается вдаваться\n     в подробности: нам за это мало платят!\nЗа каждую неотправленную посылку начислят штраф {0} <color=orange>завтра в конце дня! </color>(осталось: <color=orange>{1}</color>)\n",
+      "mode": "template"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- do they even train postmasters any more?\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается пояснять\n     дальше. Начальников почты нынче не учат?\n"
+    },
+    {
+      "source": "<color=orange>  **</color>Too many mistakes made! Bookkeeping refuses to elaborate\n     any further -- do they even train postmasters any more?\nAny remaining unshipped packages will be fined {0} per package <color=orange>at the end of the day tomorrow! </color>(you have <color=orange>{1}</color>)\n",
+      "target": "<color=orange>  **</color>Слишком много ошибок! Бухгалтерия отказывается пояснять\n     дальше. Начальников почты нынче не учат?\nЗа каждую неотправленную посылку начислят штраф {0} <color=orange>завтра в конце дня! </color>(осталось: <color=orange>{1}</color>)\n",
+      "mode": "template"
+    }
+  ]
+}

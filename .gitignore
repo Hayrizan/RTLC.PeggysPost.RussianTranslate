@@ -1,0 +1,35 @@
+# Build outputs
+bin/
+obj/
+dist/stage/
+dist/manual-stage-test/
+
+# Decompiled game sources and raw Unity exports (not distributed)
+research/decompiled/
+extracted/
+
+# Local test/save backups
+qa/
+
+# Original game artwork extracted for comparison only
+assets/textures/originals/
+assets/textures/comparison.png
+assets/textures/detail.png
+assets/textures/detail2.png
+assets/fonts/texture-audit-preview.png
+
+# Game/loader runtime files
+BepInEx/
+*.log
+
+# Local-only generated data
+dist/
+research/
+assets/textures/*.png
+assets/textures/audit/
+docs/code_strings.json
+translations/review_*.json
+__pycache__/
+*.pyc
+*.user
+.env
